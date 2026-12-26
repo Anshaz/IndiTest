@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:31:35.046Z",
+  "generatedAt": "2026-12-26T01:22:33.885Z",
   "tickerCount": 58,
   "successCount": 58,
   "errors": [],
@@ -11,110 +11,6 @@
     "insufficient": false
   },
   "results": [
-    {
-      "ticker": "BTC/USD",
-      "cfg": {
-        "name": "Speculative"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 4,
-        "maxScore": 5,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "1159.205"
-          },
-          {
-            "name": "Volume (unavailable)",
-            "on": false,
-            "excluded": true,
-            "detail": "Feed has no reliable volume for this symbol"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$42507.00"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "28pct"
-          }
-        ],
-        "action": "Setup active. Strong momentum. Enter if ATR expanded.",
-        "divergence": false,
-        "atr": {
-          "percentile": 28.000000000000004,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 42507,
-          "prevPrice": 40832.87,
-          "confirmed": true
-        },
-        "stop": "39748.44",
-        "target": "73729.97",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "9709.01",
-        "volumeReliable": false,
-        "details": {
-          "price": 49457.45,
-          "vwap": 49382.72666666666,
-          "rsi": "48.0",
-          "macdHist": "1159.205",
-          "volume": 0,
-          "volSMA": "-",
-          "hvn": "41996.94",
-          "atrPct": 28
-        }
-      },
-      "weekly": {
-        "score": 2,
-        "trend": "Bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.14807175052363447,
-        "spyReturn": 0.01668767541521464,
-        "excessReturn": 0.13138407510841982,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 87395.67,
-        "price": 49457.45,
-        "pctFromHigh": -0.4340972498980785,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": -0.40964293128503215,
-        "positive": false,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
-        "passes": false,
-        "insufficient": false
-      }
-    },
     {
       "ticker": "AAPL",
       "cfg": {
@@ -143,7 +39,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "51,091,981"
+            "detail": "51,091,978"
           },
           {
             "name": "Higher Low",
@@ -175,11 +71,11 @@
         "volumeReliable": true,
         "details": {
           "price": 345.67001,
-          "vwap": 341.17190621517415,
+          "vwap": 341.17190370864773,
           "rsi": "53.0",
           "macdHist": "0.425",
-          "volume": 12929927,
-          "volSMA": 51091981,
+          "volume": 12929900,
+          "volSMA": 51091978,
           "hvn": "269.84",
           "atrPct": 16
         }
@@ -246,7 +142,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "5,157,364"
+            "detail": "5,157,367"
           },
           {
             "name": "Higher Low",
@@ -278,11 +174,11 @@
         "volumeReliable": true,
         "details": {
           "price": 209.3,
-          "vwap": 209.46516658146257,
+          "vwap": 209.46516645674163,
           "rsi": "43.9",
           "macdHist": "0.957",
-          "volume": 2193980,
-          "volSMA": 5157364,
+          "volume": 2194000,
+          "volSMA": 5157367,
           "hvn": "246.53",
           "atrPct": 0
         }
@@ -349,7 +245,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "2,955,758"
+            "detail": "2,955,756"
           },
           {
             "name": "Higher Low",
@@ -381,11 +277,11 @@
         "volumeReliable": true,
         "details": {
           "price": 588.78003,
-          "vwap": 565.3494602951201,
+          "vwap": 565.3494651029963,
           "rsi": "53.7",
           "macdHist": "8.346",
-          "volume": 811520,
-          "volSMA": 2955758,
+          "volume": 811500,
+          "volSMA": 2955756,
           "hvn": "578.78",
           "atrPct": 0
         }
@@ -452,7 +348,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "9,528,382"
+            "detail": "9,528,378"
           },
           {
             "name": "Higher Low",
@@ -484,11 +380,11 @@
         "volumeReliable": true,
         "details": {
           "price": 47.91,
-          "vwap": 45.93853581208383,
+          "vwap": 45.938535451299096,
           "rsi": "45.1",
           "macdHist": "1.410",
-          "volume": 6438938,
-          "volSMA": 9528382,
+          "volume": 6438900,
+          "volSMA": 9528378,
           "hvn": "85.21",
           "atrPct": 0
         }
@@ -555,7 +451,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "9,555,258"
+            "detail": "9,555,256"
           },
           {
             "name": "Higher Low",
@@ -587,11 +483,11 @@
         "volumeReliable": true,
         "details": {
           "price": 259.64001,
-          "vwap": 246.46499877722155,
+          "vwap": 246.46499719213725,
           "rsi": "58.8",
           "macdHist": "2.198",
-          "volume": 3407426,
-          "volSMA": 9555258,
+          "volume": 3407400,
+          "volSMA": 9555256,
           "hvn": "100.78",
           "atrPct": 30
         }
@@ -658,7 +554,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "31,911,272"
+            "detail": "31,911,267"
           },
           {
             "name": "Higher Low",
@@ -690,11 +586,11 @@
         "volumeReliable": true,
         "details": {
           "price": 292.91,
-          "vwap": 282.4567716181977,
+          "vwap": 282.4567709175796,
           "rsi": "56.0",
           "macdHist": "3.020",
-          "volume": 13247148,
-          "volSMA": 31911272,
+          "volume": 13247100,
+          "volSMA": 31911267,
           "hvn": "281.15",
           "atrPct": 20
         }
@@ -761,7 +657,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "1,862,376"
+            "detail": "1,862,378"
           },
           {
             "name": "Higher Low",
@@ -793,11 +689,11 @@
         "volumeReliable": true,
         "details": {
           "price": 819.19,
-          "vwap": 813.4855254604562,
+          "vwap": 813.4847511036829,
           "rsi": "48.0",
           "macdHist": "5.323",
-          "volume": 513881,
-          "volSMA": 1862376,
+          "volume": 513900,
+          "volSMA": 1862378,
           "hvn": "895.25",
           "atrPct": 0
         }
@@ -864,7 +760,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "18,138,103"
+            "detail": "18,138,100"
           },
           {
             "name": "Higher Low",
@@ -896,11 +792,11 @@
         "volumeReliable": true,
         "details": {
           "price": 94.07,
-          "vwap": 94.5259502010347,
+          "vwap": 94.52595023692508,
           "rsi": "47.7",
           "macdHist": "-0.165",
-          "volume": 7077123,
-          "volSMA": 18138103,
+          "volume": 7077100,
+          "volSMA": 18138100,
           "hvn": "78.02",
           "atrPct": 10
         }
@@ -967,7 +863,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "462,345"
+            "detail": "462,344"
           },
           {
             "name": "Higher Low",
@@ -999,11 +895,11 @@
         "volumeReliable": true,
         "details": {
           "price": 1529.80005,
-          "vwap": 1474.8914864442045,
+          "vwap": 1474.8591616331385,
           "rsi": "55.4",
           "macdHist": "16.632",
-          "volume": 158904,
-          "volSMA": 462345,
+          "volume": 158900,
+          "volSMA": 462344,
           "hvn": "1853.41",
           "atrPct": 0
         }
@@ -1102,10 +998,10 @@
         "volumeReliable": true,
         "details": {
           "price": 466.63,
-          "vwap": 455.367238036528,
+          "vwap": 455.3676400135819,
           "rsi": "49.7",
           "macdHist": "4.501",
-          "volume": 7264202,
+          "volume": 7264200,
           "volSMA": 28263411,
           "hvn": "396.44",
           "atrPct": 28
@@ -1173,7 +1069,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "262,822,080"
+            "detail": "262,822,078"
           },
           {
             "name": "Higher Low",
@@ -1205,11 +1101,11 @@
         "volumeReliable": true,
         "details": {
           "price": 141.83,
-          "vwap": 136.51652949157298,
+          "vwap": 136.51650439891154,
           "rsi": "47.4",
           "macdHist": "3.483",
-          "volume": 116821516,
-          "volSMA": 262822080,
+          "volume": 116821500,
+          "volSMA": 262822078,
           "hvn": "183.94",
           "atrPct": 36
         }
@@ -1276,7 +1172,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "10,880,766"
+            "detail": "10,880,767"
           },
           {
             "name": "Higher Low",
@@ -1308,11 +1204,11 @@
         "volumeReliable": true,
         "details": {
           "price": 164.86,
-          "vwap": 163.3661012597855,
+          "vwap": 163.36599328800523,
           "rsi": "51.2",
           "macdHist": "1.286",
-          "volume": 3425995,
-          "volSMA": 10880766,
+          "volume": 3426000,
+          "volSMA": 10880767,
           "hvn": "173.71",
           "atrPct": 26
         }
@@ -1379,7 +1275,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "42,991,743"
+            "detail": "42,991,744"
           },
           {
             "name": "Higher Low",
@@ -1411,11 +1307,11 @@
         "volumeReliable": true,
         "details": {
           "price": 680.84003,
-          "vwap": 655.4926784995434,
+          "vwap": 655.492783179177,
           "rsi": "56.6",
           "macdHist": "5.842",
-          "volume": 18437086,
-          "volSMA": 42991743,
+          "volume": 18437100,
+          "volSMA": 42991744,
           "hvn": "602.23",
           "atrPct": 34
         }
@@ -1482,7 +1378,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "50,546,185"
+            "detail": "50,546,189"
           },
           {
             "name": "Higher Low",
@@ -1514,11 +1410,11 @@
         "volumeReliable": true,
         "details": {
           "price": 13.36,
-          "vwap": 12.969063661708166,
+          "vwap": 12.969063676776067,
           "rsi": "49.5",
           "macdHist": "0.174",
-          "volume": 23643562,
-          "volSMA": 50546185,
+          "volume": 23643600,
+          "volSMA": 50546189,
           "hvn": "17.48",
           "atrPct": 0
         }
@@ -1585,7 +1481,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "58,372,338"
+            "detail": "58,372,333"
           },
           {
             "name": "Higher Low",
@@ -1617,11 +1513,11 @@
         "volumeReliable": true,
         "details": {
           "price": 740.22998,
-          "vwap": 719.4714276386956,
+          "vwap": 719.471337448101,
           "rsi": "56.8",
           "macdHist": "4.442",
-          "volume": 27997541,
-          "volSMA": 58372338,
+          "volume": 27997500,
+          "volSMA": 58372333,
           "hvn": "686.41",
           "atrPct": 50
         }
@@ -1688,7 +1584,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "5,382,149"
+            "detail": "5,382,144"
           },
           {
             "name": "Higher Low",
@@ -1720,11 +1616,11 @@
         "volumeReliable": true,
         "details": {
           "price": 350.35001,
-          "vwap": 350.8748731123859,
+          "vwap": 350.8749022349184,
           "rsi": "45.8",
           "macdHist": "1.654",
-          "volume": 2049338,
-          "volSMA": 5382149,
+          "volume": 2049300,
+          "volSMA": 5382144,
           "hvn": "291.96",
           "atrPct": 0
         }
@@ -1791,7 +1687,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "25,793,183"
+            "detail": "25,793,178"
           },
           {
             "name": "Higher Low",
@@ -1823,11 +1719,11 @@
         "volumeReliable": true,
         "details": {
           "price": 124.71,
-          "vwap": 124.65552261437414,
+          "vwap": 124.65555223992648,
           "rsi": "52.4",
           "macdHist": "-0.197",
-          "volume": 14563347,
-          "volSMA": 25793183,
+          "volume": 14563300,
+          "volSMA": 25793178,
           "hvn": "119.74",
           "atrPct": 8
         }
@@ -1894,7 +1790,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "15,547,074"
+            "detail": "15,547,078"
           },
           {
             "name": "Higher Low",
@@ -1926,11 +1822,11 @@
         "volumeReliable": true,
         "details": {
           "price": 160.16,
-          "vwap": 156.88257808264368,
+          "vwap": 156.8826077936387,
           "rsi": "52.0",
           "macdHist": "0.956",
-          "volume": 4938963,
-          "volSMA": 15547074,
+          "volume": 4939000,
+          "volSMA": 15547078,
           "hvn": "151.40",
           "atrPct": 0
         }
@@ -1970,6 +1866,110 @@
       }
     },
     {
+      "ticker": "BTC/USD",
+      "cfg": {
+        "name": "Speculative"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 3,
+        "maxScore": 5,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": true,
+            "detail": "1228.652"
+          },
+          {
+            "name": "Volume (unavailable)",
+            "on": false,
+            "excluded": true,
+            "detail": "Feed has no reliable volume for this symbol"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$42507.00"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "24pct"
+          }
+        ],
+        "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
+        "divergence": false,
+        "atr": {
+          "percentile": 24,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 42507,
+          "prevPrice": 40832.87,
+          "confirmed": true
+        },
+        "stop": "39845.78",
+        "target": "74784.71",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "9982.55",
+        "volumeReliable": false,
+        "details": {
+          "price": 49828.33,
+          "vwap": 49852.136666666665,
+          "rsi": "48.9",
+          "macdHist": "1228.652",
+          "volume": 0,
+          "volSMA": "-",
+          "hvn": "41996.94",
+          "atrPct": 24
+        }
+      },
+      "weekly": {
+        "score": 2,
+        "trend": "Bullish",
+        "bullish": true
+      },
+      "relativeStrength": {
+        "tickerReturn": 0.0732216726105426,
+        "spyReturn": 0.01668767541521464,
+        "excessReturn": 0.056533997195327965,
+        "outperforming": true,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 87395.67,
+        "price": 49828.33,
+        "pctFromHigh": -0.42985356139497527,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.4308665830996663,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
       "ticker": "ASML",
       "cfg": {
         "name": "Stable"
@@ -1997,7 +1997,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "1,461,636"
+            "detail": "1,461,633"
           },
           {
             "name": "Higher Low",
@@ -2029,11 +2029,11 @@
         "volumeReliable": true,
         "details": {
           "price": 1344.54004,
-          "vwap": 1333.3254505915047,
+          "vwap": 1333.3254393783893,
           "rsi": "47.2",
           "macdHist": "14.646",
-          "volume": 676226,
-          "volSMA": 1461636,
+          "volume": 676200,
+          "volSMA": 1461633,
           "hvn": "1446.69",
           "atrPct": 20
         }
@@ -2100,7 +2100,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "8,583,779"
+            "detail": "8,583,778"
           },
           {
             "name": "Higher Low",
@@ -2132,11 +2132,11 @@
         "volumeReliable": true,
         "details": {
           "price": 85.29,
-          "vwap": 86.08505266658455,
+          "vwap": 86.08514491100969,
           "rsi": "42.7",
           "macdHist": "0.589",
-          "volume": 4601815,
-          "volSMA": 8583779,
+          "volume": 4601800,
+          "volSMA": 8583778,
           "hvn": "108.88",
           "atrPct": 0
         }
@@ -2203,7 +2203,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "8,563,613"
+            "detail": "8,563,611"
           },
           {
             "name": "Higher Low",
@@ -2231,11 +2231,11 @@
         "volumeReliable": true,
         "details": {
           "price": 101.72,
-          "vwap": 98.17708065026551,
+          "vwap": 98.17708045444225,
           "rsi": "46.4",
           "macdHist": "2.446",
-          "volume": 5863513,
-          "volSMA": 8563613,
+          "volume": 5863500,
+          "volSMA": 8563611,
           "hvn": "164.05",
           "atrPct": 0
         }
@@ -2302,7 +2302,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "2,263,966"
+            "detail": "2,263,967"
           },
           {
             "name": "Higher Low",
@@ -2330,11 +2330,11 @@
         "volumeReliable": true,
         "details": {
           "price": 1051.81006,
-          "vwap": 1061.1768961619293,
+          "vwap": 1061.1769224787188,
           "rsi": "49.4",
           "macdHist": "-2.942",
-          "volume": 757495,
-          "volSMA": 2263966,
+          "volume": 757500,
+          "volSMA": 2263967,
           "hvn": "948.91",
           "atrPct": 28
         }
@@ -2401,7 +2401,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "8,638,481"
+            "detail": "8,638,478"
           },
           {
             "name": "Higher Low",
@@ -2429,11 +2429,11 @@
         "volumeReliable": true,
         "details": {
           "price": 209.73,
-          "vwap": 205.4500068800089,
+          "vwap": 205.45000615353555,
           "rsi": "53.4",
           "macdHist": "1.067",
-          "volume": 2123329,
-          "volSMA": 8638481,
+          "volume": 2123300,
+          "volSMA": 8638478,
           "hvn": "189.24",
           "atrPct": 2
         }
@@ -2500,7 +2500,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "13,198,030"
+            "detail": "13,198,033"
           },
           {
             "name": "Higher Low",
@@ -2532,11 +2532,11 @@
         "volumeReliable": true,
         "details": {
           "price": 136.27,
-          "vwap": 130.17265394361246,
+          "vwap": 130.17267777641146,
           "rsi": "70.0",
           "macdHist": "-0.086",
-          "volume": 3525869,
-          "volSMA": 13198030,
+          "volume": 3525900,
+          "volSMA": 13198033,
           "hvn": "104.41",
           "atrPct": 58
         }
@@ -2554,9 +2554,9 @@
         "insufficient": false
       },
       "high52w": {
-        "high52w": 136.63499,
+        "high52w": 136.64,
         "price": 136.27,
-        "pctFromHigh": -0.002671277686630471,
+        "pctFromHigh": -0.002707845433255095,
         "nearHigh": true,
         "insufficient": false
       },
@@ -2603,7 +2603,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "11,536,107"
+            "detail": "11,536,111"
           },
           {
             "name": "Higher Low",
@@ -2635,11 +2635,11 @@
         "volumeReliable": true,
         "details": {
           "price": 13.26,
-          "vwap": 13.658208737677214,
+          "vwap": 13.658208680952304,
           "rsi": "34.6",
           "macdHist": "0.419",
-          "volume": 5347265,
-          "volSMA": 11536107,
+          "volume": 5347300,
+          "volSMA": 11536111,
           "hvn": "28.52",
           "atrPct": 0
         }
@@ -2706,7 +2706,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "91,922,821"
+            "detail": "91,922,822"
           },
           {
             "name": "Higher Low",
@@ -2738,11 +2738,11 @@
         "volumeReliable": true,
         "details": {
           "price": 57.07,
-          "vwap": 57.051397589224436,
+          "vwap": 57.05139759057958,
           "rsi": "46.4",
           "macdHist": "1.112",
-          "volume": 39582188,
-          "volSMA": 91922821,
+          "volume": 39582200,
+          "volSMA": 91922822,
           "hvn": "46.57",
           "atrPct": 0
         }
@@ -2809,7 +2809,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "7,748,691"
+            "detail": "7,748,689"
           },
           {
             "name": "Higher Low",
@@ -2837,11 +2837,11 @@
         "volumeReliable": true,
         "details": {
           "price": 257.76001,
-          "vwap": 261.5994533285512,
+          "vwap": 261.59946784134314,
           "rsi": "42.7",
           "macdHist": "-0.300",
-          "volume": 1496921,
-          "volSMA": 7748691,
+          "volume": 1496900,
+          "volSMA": 7748689,
           "hvn": "255.93",
           "atrPct": 0
         }
@@ -2908,7 +2908,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "10,276,174"
+            "detail": "10,276,178"
           },
           {
             "name": "Higher Low",
@@ -2936,11 +2936,11 @@
         "volumeReliable": true,
         "details": {
           "price": 311.5,
-          "vwap": 307.12248139183794,
+          "vwap": 307.12249287208004,
           "rsi": "48.6",
           "macdHist": "1.642",
-          "volume": 2155963,
-          "volSMA": 10276174,
+          "volume": 2156000,
+          "volSMA": 10276178,
           "hvn": "307.51",
           "atrPct": 12
         }
@@ -3007,7 +3007,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "2,870,041"
+            "detail": "2,870,044"
           },
           {
             "name": "Higher Low",
@@ -3035,11 +3035,11 @@
         "volumeReliable": true,
         "details": {
           "price": 1349.81006,
-          "vwap": 1369.8593475892098,
+          "vwap": 1369.8593330435,
           "rsi": "48.1",
           "macdHist": "-7.068",
-          "volume": 905769,
-          "volSMA": 2870041,
+          "volume": 905800,
+          "volSMA": 2870044,
           "hvn": "1043.12",
           "atrPct": 0
         }
@@ -3106,7 +3106,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "11,761,493"
+            "detail": "11,761,489"
           },
           {
             "name": "Higher Low",
@@ -3116,13 +3116,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "46pct"
+            "detail": "48pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 46,
+          "percentile": 48,
           "compressed": false,
           "expanded": false
         },
@@ -3131,20 +3131,20 @@
           "prevPrice": 189.98,
           "confirmed": true
         },
-        "stop": "190.10",
-        "target": "402.76",
+        "stop": "190.08",
+        "target": "402.81",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "60.76",
+        "riskPerShare": "60.78",
         "volumeReliable": true,
         "details": {
           "price": 250.86,
-          "vwap": 244.20174000511747,
+          "vwap": 244.20308948909135,
           "rsi": "57.5",
           "macdHist": "0.736",
-          "volume": 4088934,
-          "volSMA": 11761493,
+          "volume": 4088900,
+          "volSMA": 11761489,
           "hvn": "54.81",
-          "atrPct": 46
+          "atrPct": 48
         }
       },
       "weekly": {
@@ -3209,7 +3209,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "45,363,927"
+            "detail": "45,363,922"
           },
           {
             "name": "Higher Low",
@@ -3241,11 +3241,11 @@
         "volumeReliable": true,
         "details": {
           "price": 65.59,
-          "vwap": 60.76668524192533,
+          "vwap": 60.766684995433444,
           "rsi": "64.2",
           "macdHist": "0.845",
-          "volume": 18554143,
-          "volSMA": 45363927,
+          "volume": 18554100,
+          "volSMA": 45363922,
           "hvn": "95.83",
           "atrPct": 2
         }
@@ -3344,10 +3344,10 @@
         "volumeReliable": true,
         "details": {
           "price": 2.66,
-          "vwap": 2.5897636390118692,
+          "vwap": 2.5897636388315926,
           "rsi": "48.4",
           "macdHist": "0.045",
-          "volume": 25774804,
+          "volume": 25774800,
           "volSMA": 48798378,
           "hvn": "4.76",
           "atrPct": 44
@@ -3415,7 +3415,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "18,777,257"
+            "detail": "18,777,256"
           },
           {
             "name": "Higher Low",
@@ -3447,11 +3447,11 @@
         "volumeReliable": true,
         "details": {
           "price": 80.26,
-          "vwap": 82.01847029935408,
+          "vwap": 82.01850025974066,
           "rsi": "37.3",
           "macdHist": "1.250",
-          "volume": 6882609,
-          "volSMA": 18777257,
+          "volume": 6882600,
+          "volSMA": 18777256,
           "hvn": "100.95",
           "atrPct": 0
         }
@@ -3550,10 +3550,10 @@
         "volumeReliable": true,
         "details": {
           "price": 120.040001,
-          "vwap": 106.89879482203038,
+          "vwap": 106.89879489204958,
           "rsi": "58.1",
           "macdHist": "2.802",
-          "volume": 9224696,
+          "volume": 9224700,
           "volSMA": 43575311,
           "hvn": "144.08",
           "atrPct": 0
@@ -3621,7 +3621,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "19,574,979"
+            "detail": "19,574,978"
           },
           {
             "name": "Higher Low",
@@ -3653,11 +3653,11 @@
         "volumeReliable": true,
         "details": {
           "price": 208.16,
-          "vwap": 186.97077598537237,
+          "vwap": 186.97077531722707,
           "rsi": "68.7",
           "macdHist": "3.209",
-          "volume": 7639912,
-          "volSMA": 19574979,
+          "volume": 7639900,
+          "volSMA": 19574978,
           "hvn": "135.68",
           "atrPct": 12
         }
@@ -3724,7 +3724,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "29,655,581"
+            "detail": "29,655,578"
           },
           {
             "name": "Higher Low",
@@ -3749,18 +3749,18 @@
           "prevPrice": 358.92999,
           "confirmed": false
         },
-        "stop": "366.34",
-        "target": "461.47",
+        "stop": "366.33",
+        "target": "461.49",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "27.18",
+        "riskPerShare": "27.19",
         "volumeReliable": true,
         "details": {
           "price": 393.51999,
-          "vwap": 382.44083309625853,
+          "vwap": 382.4414438260927,
           "rsi": "55.3",
           "macdHist": "2.654",
-          "volume": 13762933,
-          "volSMA": 29655581,
+          "volume": 13762900,
+          "volSMA": 29655578,
           "hvn": "403.14",
           "atrPct": 36
         }
@@ -3827,7 +3827,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "13,454,614"
+            "detail": "13,454,611"
           },
           {
             "name": "Higher Low",
@@ -3859,11 +3859,11 @@
         "volumeReliable": true,
         "details": {
           "price": 15.33,
-          "vwap": 14.927378081588508,
+          "vwap": 14.927426468247281,
           "rsi": "55.8",
           "macdHist": "0.019",
-          "volume": 8810122,
-          "volSMA": 13454614,
+          "volume": 8810100,
+          "volSMA": 13454611,
           "hvn": "14.88",
           "atrPct": 38
         }
@@ -3930,7 +3930,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "7,497,937"
+            "detail": "7,497,933"
           },
           {
             "name": "Higher Low",
@@ -3962,11 +3962,11 @@
         "volumeReliable": true,
         "details": {
           "price": 297.51999,
-          "vwap": 316.9893551051921,
+          "vwap": 316.9889013570885,
           "rsi": "41.6",
           "macdHist": "1.755",
-          "volume": 2477731,
-          "volSMA": 7497937,
+          "volume": 2477700,
+          "volSMA": 7497933,
           "hvn": "324.06",
           "atrPct": 12
         }
@@ -4033,7 +4033,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "23,667,854"
+            "detail": "23,667,856"
           },
           {
             "name": "Higher Low",
@@ -4065,11 +4065,11 @@
         "volumeReliable": true,
         "details": {
           "price": 481.10001,
-          "vwap": 452.42449686165935,
+          "vwap": 452.4245006841675,
           "rsi": "52.0",
           "macdHist": "8.901",
-          "volume": 9151990,
-          "volSMA": 23667854,
+          "volume": 9152000,
+          "volSMA": 23667856,
           "hvn": "223.49",
           "atrPct": 30
         }
@@ -4136,7 +4136,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "42,418,670"
+            "detail": "42,418,667"
           },
           {
             "name": "Higher Low",
@@ -4164,11 +4164,11 @@
         "volumeReliable": true,
         "details": {
           "price": 274.20999,
-          "vwap": 259.23643157254395,
+          "vwap": 259.2364890303518,
           "rsi": "63.7",
           "macdHist": "2.318",
-          "volume": 13949829,
-          "volSMA": 42418670,
+          "volume": 13949800,
+          "volSMA": 42418667,
           "hvn": "248.44",
           "atrPct": 22
         }
@@ -4235,7 +4235,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "7,885,966"
+            "detail": "7,885,967"
           },
           {
             "name": "Higher Low",
@@ -4260,18 +4260,18 @@
           "prevPrice": 187.53999,
           "confirmed": false
         },
-        "stop": "215.72",
-        "target": "272.18",
+        "stop": "215.71",
+        "target": "272.20",
         "rewardMultiplier": 2,
-        "riskPerShare": "18.82",
+        "riskPerShare": "18.83",
         "volumeReliable": true,
         "details": {
           "price": 234.53999,
-          "vwap": 202.75664905803305,
+          "vwap": 202.75684346668336,
           "rsi": "69.4",
           "macdHist": "4.254",
-          "volume": 3493697,
-          "volSMA": 7885966,
+          "volume": 3493700,
+          "volSMA": 7885967,
           "hvn": "141.90",
           "atrPct": 34
         }
@@ -4289,9 +4289,9 @@
         "insufficient": false
       },
       "high52w": {
-        "high52w": 236.19,
+        "high52w": 236.23,
         "price": 234.53999,
-        "pctFromHigh": -0.006985943520047457,
+        "pctFromHigh": -0.007154087118486225,
         "nearHigh": true,
         "insufficient": false
       },
@@ -4338,7 +4338,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "36,994,226"
+            "detail": "36,994,222"
           },
           {
             "name": "Higher Low",
@@ -4370,11 +4370,11 @@
         "volumeReliable": true,
         "details": {
           "price": 398.38,
-          "vwap": 352.6377524220036,
+          "vwap": 352.63774960660083,
           "rsi": "66.3",
           "macdHist": "7.066",
-          "volume": 9754935,
-          "volSMA": 36994226,
+          "volume": 9754900,
+          "volSMA": 36994222,
           "hvn": "337.68",
           "atrPct": 42
         }
@@ -4441,7 +4441,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "24,645,115"
+            "detail": "24,645,111"
           },
           {
             "name": "Higher Low",
@@ -4473,11 +4473,11 @@
         "volumeReliable": true,
         "details": {
           "price": 1.65,
-          "vwap": 1.767508035134826,
+          "vwap": 1.7674533665337162,
           "rsi": "43.3",
           "macdHist": "0.013",
-          "volume": 14368934,
-          "volSMA": 24645115,
+          "volume": 14368900,
+          "volSMA": 24645111,
           "hvn": "5.96",
           "atrPct": 8
         }
@@ -4544,7 +4544,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "2,558,234"
+            "detail": "2,558,233"
           },
           {
             "name": "Higher Low",
@@ -4576,11 +4576,11 @@
         "volumeReliable": true,
         "details": {
           "price": 279.62,
-          "vwap": 304.06463975082113,
+          "vwap": 304.06464418604844,
           "rsi": "38.7",
           "macdHist": "-2.170",
-          "volume": 1092709,
-          "volSMA": 2558234,
+          "volume": 1092700,
+          "volSMA": 2558233,
           "hvn": "328.17",
           "atrPct": 70
         }
@@ -4647,7 +4647,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "10,230,397"
+            "detail": "10,230,400"
           },
           {
             "name": "Higher Low",
@@ -4679,11 +4679,11 @@
         "volumeReliable": true,
         "details": {
           "price": 2.86,
-          "vwap": 2.781305744139354,
+          "vwap": 2.781305752192031,
           "rsi": "48.6",
           "macdHist": "0.045",
-          "volume": 6378772,
-          "volSMA": 10230397,
+          "volume": 6378800,
+          "volSMA": 10230400,
           "hvn": "5.66",
           "atrPct": 2
         }
@@ -4750,7 +4750,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "12,434,266"
+            "detail": "12,434,267"
           },
           {
             "name": "Higher Low",
@@ -4782,11 +4782,11 @@
         "volumeReliable": true,
         "details": {
           "price": 179.050003,
-          "vwap": 190.25865300701963,
+          "vwap": 190.2586526922706,
           "rsi": "41.6",
           "macdHist": "1.451",
-          "volume": 3762393,
-          "volSMA": 12434266,
+          "volume": 3762400,
+          "volSMA": 12434267,
           "hvn": "233.98",
           "atrPct": 0
         }
@@ -4853,7 +4853,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "3,182,062"
+            "detail": "3,182,067"
           },
           {
             "name": "Higher Low",
@@ -4881,11 +4881,11 @@
         "volumeReliable": true,
         "details": {
           "price": 685.48999,
-          "vwap": 661.1917376482546,
+          "vwap": 661.1880627854948,
           "rsi": "65.2",
           "macdHist": "0.941",
-          "volume": 970254,
-          "volSMA": 3182062,
+          "volume": 970300,
+          "volSMA": 3182067,
           "hvn": "492.14",
           "atrPct": 24
         }
@@ -4952,7 +4952,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "31,013,036"
+            "detail": "31,013,033"
           },
           {
             "name": "Higher Low",
@@ -4980,11 +4980,11 @@
         "volumeReliable": true,
         "details": {
           "price": 4.9,
-          "vwap": 5.0996675270464324,
+          "vwap": 5.099672593797358,
           "rsi": "44.3",
           "macdHist": "0.093",
-          "volume": 17828223,
-          "volSMA": 31013036,
+          "volume": 17828200,
+          "volSMA": 31013033,
           "hvn": "11.21",
           "atrPct": 0
         }
@@ -5051,7 +5051,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "13,100,101"
+            "detail": "13,100,100"
           },
           {
             "name": "Higher Low",
@@ -5083,11 +5083,11 @@
         "volumeReliable": true,
         "details": {
           "price": 736.89001,
-          "vwap": 670.6938706995896,
+          "vwap": 670.693868581861,
           "rsi": "68.6",
           "macdHist": "8.931",
-          "volume": 5385109,
-          "volSMA": 13100101,
+          "volume": 5385100,
+          "volSMA": 13100100,
           "hvn": "669.51",
           "atrPct": 18
         }
@@ -5154,7 +5154,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "38,779,382"
+            "detail": "38,779,378"
           },
           {
             "name": "Higher Low",
@@ -5179,18 +5179,18 @@
           "prevPrice": 548.13,
           "confirmed": true
         },
-        "stop": "625.64",
-        "target": "1029.29",
+        "stop": "625.63",
+        "target": "1029.31",
         "rewardMultiplier": 2,
-        "riskPerShare": "134.55",
+        "riskPerShare": "134.56",
         "volumeReliable": true,
         "details": {
           "price": 760.19,
-          "vwap": 747.6331835139646,
+          "vwap": 747.6343263684181,
           "rsi": "49.9",
           "macdHist": "8.308",
-          "volume": 15601336,
-          "volSMA": 38779382,
+          "volume": 15601300,
+          "volSMA": 38779378,
           "hvn": "431.48",
           "atrPct": 30
         }
@@ -5257,7 +5257,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "9,747,417"
+            "detail": "9,747,422"
           },
           {
             "name": "Higher Low",
@@ -5285,11 +5285,11 @@
         "volumeReliable": true,
         "details": {
           "price": 176.49001,
-          "vwap": 173.91605001570645,
+          "vwap": 173.9160500972222,
           "rsi": "63.2",
           "macdHist": "-0.299",
-          "volume": 2154456,
-          "volSMA": 9747417,
+          "volume": 2154500,
+          "volSMA": 9747422,
           "hvn": "144.73",
           "atrPct": 4
         }
@@ -5356,7 +5356,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "11,845,134"
+            "detail": "11,845,133"
           },
           {
             "name": "Higher Low",
@@ -5388,11 +5388,11 @@
         "volumeReliable": true,
         "details": {
           "price": 17.63,
-          "vwap": 18.153610830684887,
+          "vwap": 18.1536113864644,
           "rsi": "50.8",
           "macdHist": "-0.048",
-          "volume": 5002106,
-          "volSMA": 11845134,
+          "volume": 5002100,
+          "volSMA": 11845133,
           "hvn": "16.68",
           "atrPct": 14
         }
@@ -5459,7 +5459,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "32,247,972"
+            "detail": "32,247,967"
           },
           {
             "name": "Higher Low",
@@ -5491,11 +5491,11 @@
         "volumeReliable": true,
         "details": {
           "price": 13.15,
-          "vwap": 12.144051906103835,
+          "vwap": 12.144051831137809,
           "rsi": "57.6",
           "macdHist": "0.220",
-          "volume": 17539448,
-          "volSMA": 32247972,
+          "volume": 17539400,
+          "volSMA": 32247967,
           "hvn": "14.94",
           "atrPct": 56
         }
@@ -5562,7 +5562,7 @@
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "6,675,105"
+            "detail": "6,675,100"
           },
           {
             "name": "Higher Low",
@@ -5590,12 +5590,12 @@
         "volumeReliable": true,
         "details": {
           "price": 447.41,
-          "vwap": 429.3180674200929,
+          "vwap": 429.3185403127334,
           "rsi": "66.6",
           "macdHist": "1.017",
-          "volume": 1999941,
-          "volSMA": 6675105,
-          "hvn": "328.44",
+          "volume": 1999900,
+          "volSMA": 6675100,
+          "hvn": "328.46",
           "atrPct": 28
         }
       },
@@ -5612,9 +5612,9 @@
         "insufficient": false
       },
       "high52w": {
-        "high52w": 447.45001,
+        "high52w": 447.54001,
         "price": 447.41,
-        "pctFromHigh": -0.00008941781004764134,
+        "pctFromHigh": -0.0002904991667671684,
         "nearHigh": true,
         "insufficient": false
       },
@@ -5661,7 +5661,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "24,437,338"
+            "detail": "24,437,333"
           },
           {
             "name": "Higher Low",
@@ -5693,11 +5693,11 @@
         "volumeReliable": true,
         "details": {
           "price": 31.02,
-          "vwap": 31.465156976743813,
+          "vwap": 31.46512056708693,
           "rsi": "50.5",
           "macdHist": "0.261",
-          "volume": 11198345,
-          "volSMA": 24437338,
+          "volume": 11198300,
+          "volSMA": 24437333,
           "hvn": "32.34",
           "atrPct": 54
         }
@@ -5764,7 +5764,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "21,460,791"
+            "detail": "21,460,789"
           },
           {
             "name": "Higher Low",
@@ -5796,11 +5796,11 @@
         "volumeReliable": true,
         "details": {
           "price": 56.44,
-          "vwap": 56.8269697891497,
+          "vwap": 56.82697055272609,
           "rsi": "49.7",
           "macdHist": "0.165",
-          "volume": 7238516,
-          "volSMA": 21460791,
+          "volume": 7238500,
+          "volSMA": 21460789,
           "hvn": "68.76",
           "atrPct": 24
         }
@@ -5867,7 +5867,7 @@
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "94,978,206"
+            "detail": "94,978,211"
           },
           {
             "name": "Higher Low",
@@ -5899,11 +5899,11 @@
         "volumeReliable": true,
         "details": {
           "price": 87.46,
-          "vwap": 90.8712736043441,
+          "vwap": 90.87127355479511,
           "rsi": "41.8",
           "macdHist": "2.107",
-          "volume": 51508155,
-          "volSMA": 94978206,
+          "volume": 51508200,
+          "volSMA": 94978211,
           "hvn": "78.86",
           "atrPct": 0
         }
