@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-30T02:02:26.997Z",
+  "generatedAt": "2026-12-31T01:53:13.311Z",
   "tickerCount": 58,
   "successCount": 58,
   "errors": [],
   "regime": {
     "bullish": false,
-    "price": 736.27002,
-    "sma": 737.4059975199999,
-    "pctFromSma": -0.1540504855968519,
+    "price": 729.60999,
+    "sma": 736.6685977200001,
+    "pctFromSma": -0.9581795317251945,
     "insufficient": false
   },
   "results": [
     {
-      "ticker": "AAPL",
+      "ticker": "IONQ",
       "cfg": {
-        "name": "Stable"
+        "name": "Speculative"
       },
       "autoClassified": false,
       "daily": {
-        "score": 4,
+        "score": 6,
         "maxScore": 6,
         "conditions": [
           {
@@ -29,22 +29,229 @@
           {
             "name": "RSI Momentum",
             "on": true,
+            "detail": "Rising 45-70"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": true,
+            "detail": "0.129"
+          },
+          {
+            "name": "Volume > 1×SMA",
+            "on": true,
+            "detail": "34,481,937"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$27.85"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": true,
+            "detail": "78pct"
+          }
+        ],
+        "action": "Max confluence — execute. All layers aligned. Stop below higher low.",
+        "divergence": false,
+        "atr": {
+          "percentile": 78,
+          "compressed": false,
+          "expanded": true
+        },
+        "higherLow": {
+          "price": 27.85,
+          "prevPrice": 20.28,
+          "confirmed": true
+        },
+        "stop": "24.95",
+        "target": "56.35",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "8.97",
+        "volumeReliable": true,
+        "details": {
+          "price": 33.92,
+          "vwap": 32.13002402601,
+          "rsi": "56.4",
+          "macdHist": "0.129",
+          "volume": 64318537,
+          "volSMA": 34481937,
+          "hvn": "32.29",
+          "atrPct": 78
+        }
+      },
+      "weekly": {
+        "score": 2,
+        "trend": "Bullish",
+        "bullish": true
+      },
+      "relativeStrength": {
+        "tickerReturn": 0.21620652563642886,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.22897967786331172,
+        "outperforming": true,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 73.65,
+        "price": 33.92,
+        "pctFromHigh": -0.5394433129667345,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.4196685082872928,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": true,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "CRWD",
+      "cfg": {
+        "name": "Speculative"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 5,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": true,
+            "detail": "Above"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Rising 45-70"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": true,
+            "detail": "2.699"
+          },
+          {
+            "name": "Volume > 1×SMA",
+            "on": true,
+            "detail": "9,207,838"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$222.05"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "20pct"
+          }
+        ],
+        "action": "Setup active. Strong momentum. Enter if ATR expanded.",
+        "divergence": false,
+        "atr": {
+          "percentile": 20,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 222.050003,
+          "prevPrice": 194.7,
+          "confirmed": true
+        },
+        "stop": "209.00",
+        "target": "429.85",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "63.10",
+        "volumeReliable": true,
+        "details": {
+          "price": 272.10001,
+          "vwap": 252.0262589751806,
+          "rsi": "64.1",
+          "macdHist": "2.699",
+          "volume": 10774543,
+          "volSMA": 9207838,
+          "hvn": "100.78",
+          "atrPct": 20
+        }
+      },
+      "weekly": {
+        "score": 2,
+        "trend": "Bullish",
+        "bullish": true
+      },
+      "relativeStrength": {
+        "tickerReturn": 0.16796158303644246,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.1807347352633253,
+        "outperforming": true,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 286.98999,
+        "price": 272.10001,
+        "pctFromHigh": -0.05188327300196074,
+        "nearHigh": true,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.9771806433989619,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": true,
+        "above150": true,
+        "above200": true,
+        "stacked": true,
+        "sma200Rising": true,
+        "passes": true,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "BTC/USD",
+      "cfg": {
+        "name": "Speculative"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 4,
+        "maxScore": 5,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": true,
+            "detail": "Near & rising"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
             "detail": "Oversold bounce"
           },
           {
             "name": "MACD Momentum",
             "on": true,
-            "detail": "0.759"
+            "detail": "992.125"
           },
           {
-            "name": "Volume > 1.1×SMA",
+            "name": "Volume (unavailable)",
             "on": false,
-            "detail": "46,288,302"
+            "excluded": true,
+            "detail": "Feed has no reliable volume for this symbol"
           },
           {
             "name": "Higher Low",
             "on": true,
-            "detail": "$340.38 (early)"
+            "detail": "$47676.34"
           },
           {
             "name": "ATR Expanded",
@@ -52,7 +259,7 @@
             "detail": "4pct"
           }
         ],
-        "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
+        "action": "Setup active. Strong momentum. Enter if ATR expanded.",
         "divergence": false,
         "atr": {
           "percentile": 4,
@@ -60,62 +267,62 @@
           "expanded": false
         },
         "higherLow": {
-          "price": 340.38,
-          "prevPrice": 323.20001,
-          "confirmed": false
+          "price": 47676.34,
+          "prevPrice": 42507,
+          "confirmed": true
         },
-        "stop": "337.22",
-        "target": "355.76",
-        "rewardMultiplier": 2,
-        "riskPerShare": "6.18",
-        "volumeReliable": true,
+        "stop": "45221.44",
+        "target": "64729.28",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "5573.67",
+        "volumeReliable": false,
         "details": {
-          "price": 343.39999,
-          "vwap": 339.8076801216265,
-          "rsi": "50.6",
-          "macdHist": "0.759",
-          "volume": 20554218,
-          "volSMA": 46288302,
-          "hvn": "269.84",
+          "price": 50795.11,
+          "vwap": 50812.956666666665,
+          "rsi": "52.7",
+          "macdHist": "992.125",
+          "volume": 0,
+          "volSMA": "-",
+          "hvn": "41996.94",
           "atrPct": 4
         }
       },
       "weekly": {
-        "score": 0,
-        "trend": "Bearish",
-        "bullish": false
+        "score": 2,
+        "trend": "Bullish",
+        "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": -0.02994353107344632,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.034514343838026755,
-        "outperforming": false,
+        "tickerReturn": 0.08160125614102039,
+        "spyReturn": 0.034482284861043995,
+        "excessReturn": 0.04711897127997639,
+        "outperforming": true,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 360.82999,
-        "price": 343.39999,
-        "pctFromHigh": -0.04830529746155525,
-        "nearHigh": true,
+        "high52w": 87395.67,
+        "price": 50795.11,
+        "pctFromHigh": -0.4187914572884446,
+        "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.3114119353113363,
-        "positive": true,
+        "return12m1": -0.4004375045043617,
+        "positive": false,
         "insufficient": false
       },
       "trend": {
         "above50": false,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
         "passes": false,
         "insufficient": false
       }
     },
     {
-      "ticker": "IONQ",
+      "ticker": "MRNA",
       "cfg": {
         "name": "Speculative"
       },
@@ -131,295 +338,89 @@
           },
           {
             "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
+            "on": true,
+            "detail": "Rising 45-70"
           },
           {
             "name": "MACD Momentum",
-            "on": false,
-            "detail": "0.017"
+            "on": true,
+            "detail": "0.945"
           },
           {
             "name": "Volume > 1×SMA",
-            "on": true,
-            "detail": "29,701,753"
+            "on": false,
+            "detail": "12,472,293"
           },
           {
             "name": "Higher Low",
             "on": true,
-            "detail": "$27.85"
+            "detail": "$208.51"
           },
           {
             "name": "ATR Expanded",
-            "on": true,
-            "detail": "72pct"
+            "on": false,
+            "detail": "44pct"
           }
         ],
         "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
         "divergence": false,
         "atr": {
-          "percentile": 72,
+          "percentile": 44,
           "compressed": false,
-          "expanded": true
-        },
-        "higherLow": {
-          "price": 27.85,
-          "prevPrice": 20.28,
-          "confirmed": true
-        },
-        "stop": "24.96",
-        "target": "49.77",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "7.09",
-        "volumeReliable": true,
-        "details": {
-          "price": 32.049999,
-          "vwap": 31.85770632841959,
-          "rsi": "52.8",
-          "macdHist": "0.017",
-          "volume": 66937780,
-          "volSMA": 29701753,
-          "hvn": "32.29",
-          "atrPct": 72
-        }
-      },
-      "weekly": {
-        "score": 2,
-        "trend": "Bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.22048739527798925,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.2159165825134088,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 73.65,
-        "price": 32.049999,
-        "pctFromHigh": -0.5648336863543788,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": -0.45717391304347826,
-        "positive": false,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "JPM",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 4,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "2.071"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "8,166,333"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$309.75 (early)"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
           "expanded": false
         },
         "higherLow": {
-          "price": 309.75,
-          "prevPrice": 288.089996,
-          "confirmed": false
+          "price": 208.50999,
+          "prevPrice": 189.98,
+          "confirmed": true
         },
-        "stop": "306.89",
-        "target": "319.79",
-        "rewardMultiplier": 2,
-        "riskPerShare": "4.30",
+        "stop": "190.03",
+        "target": "434.50",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "69.85",
         "volumeReliable": true,
         "details": {
-          "price": 311.19,
-          "vwap": 306.0742260770917,
-          "rsi": "48.3",
-          "macdHist": "2.071",
-          "volume": 5217601,
-          "volSMA": 8166333,
-          "hvn": "307.51",
-          "atrPct": 0
+          "price": 259.88,
+          "vwap": 245.4363279118346,
+          "rsi": "59.4",
+          "macdHist": "0.945",
+          "volume": 6967137,
+          "volSMA": 12472293,
+          "hvn": "54.81",
+          "atrPct": 44
         }
       },
       "weekly": {
         "score": 1,
-        "trend": "Bearish, improving",
-        "bullish": false
+        "trend": "Cautiously bullish",
+        "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": -0.03450094629394063,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.03907175905852107,
-        "outperforming": false,
+        "tickerReturn": 0.08950656101957823,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.10227971324646108,
+        "outperforming": true,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 366.5,
-        "price": 311.19,
-        "pctFromHigh": -0.15091405184174625,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": -0.015095635997682351,
-        "positive": false,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": true,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "KO",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 4,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "0.035"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "16,620,732"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$92.14 (early)"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 92.14,
-          "prevPrice": 91.69,
-          "confirmed": false
-        },
-        "stop": "91.44",
-        "target": "101.22",
-        "rewardMultiplier": 2,
-        "riskPerShare": "3.26",
-        "volumeReliable": true,
-        "details": {
-          "price": 94.7,
-          "vwap": 94.32440224289628,
-          "rsi": "51.2",
-          "macdHist": "0.035",
-          "volume": 13094290,
-          "volSMA": 16620732,
-          "hvn": "78.09",
-          "atrPct": 0
-        }
-      },
-      "weekly": {
-        "score": 0,
-        "trend": "Bearish",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": -0.012924744632061651,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.017495557396642082,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 100.56,
-        "price": 94.7,
-        "pctFromHigh": -0.05827366746221161,
+        "high52w": 282.5,
+        "price": 259.88,
+        "pctFromHigh": -0.08007079646017701,
         "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.39401746099899815,
+        "return12m1": 6.826645264847513,
         "positive": true,
         "insufficient": false
       },
       "trend": {
-        "above50": false,
+        "above50": true,
         "above150": true,
         "above200": true,
         "stacked": true,
         "sma200Rising": true,
-        "passes": false,
+        "passes": true,
         "insufficient": false
       }
     },
@@ -436,7 +437,7 @@
           {
             "name": "VWAP Bias",
             "on": true,
-            "detail": "Near & rising"
+            "detail": "Above"
           },
           {
             "name": "RSI Momentum",
@@ -446,12 +447,12 @@
           {
             "name": "MACD Momentum",
             "on": true,
-            "detail": "1.415"
+            "detail": "1.505"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "17,104,050"
+            "detail": "16,099,089"
           },
           {
             "name": "Higher Low",
@@ -476,18 +477,18 @@
           "prevPrice": 74.24,
           "confirmed": false
         },
-        "stop": "75.82",
-        "target": "89.11",
+        "stop": "75.86",
+        "target": "91.34",
         "rewardMultiplier": 2,
-        "riskPerShare": "4.43",
+        "riskPerShare": "5.16",
         "volumeReliable": true,
         "details": {
-          "price": 80.25,
-          "vwap": 81.18771182035401,
-          "rsi": "38.0",
-          "macdHist": "1.415",
-          "volume": 12518552,
-          "volSMA": 17104050,
+          "price": 81.019997,
+          "vwap": 80.800238390018,
+          "rsi": "39.9",
+          "macdHist": "1.505",
+          "volume": 13289505,
+          "volSMA": 16099089,
           "hvn": "100.95",
           "atrPct": 0
         }
@@ -498,21 +499,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.11501985002205564,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.11959066278663608,
+        "tickerReturn": -0.10554209538529472,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.09276894315841186,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 159.5,
-        "price": 80.25,
-        "pctFromHigh": -0.49686520376175547,
+        "price": 81.019997,
+        "pctFromHigh": -0.49203763636363634,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.39697186301903953,
+        "return12m1": -0.41337818605252946,
         "positive": false,
         "insufficient": false
       },
@@ -520,212 +521,6 @@
         "above50": false,
         "above150": false,
         "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "UNH",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 4,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "2.410"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "4,992,063"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$325.25"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 325.25,
-          "prevPrice": 319.13,
-          "confirmed": true
-        },
-        "stop": "320.46",
-        "target": "420.63",
-        "rewardMultiplier": 2,
-        "riskPerShare": "33.39",
-        "volumeReliable": true,
-        "details": {
-          "price": 353.85001,
-          "vwap": 350.88616745519147,
-          "rsi": "48.6",
-          "macdHist": "2.410",
-          "volume": 3422169,
-          "volSMA": 4992063,
-          "hvn": "291.96",
-          "atrPct": 0
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": -0.0036042857545124265,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.00817509851909286,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 461.62,
-        "price": 353.85001,
-        "pctFromHigh": -0.23346040032927518,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.0590061495044496,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": true,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "WMT",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 4,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "0.066"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "24,580,945"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$119.60 (early)"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 119.6,
-          "prevPrice": 118.28,
-          "confirmed": false
-        },
-        "stop": "118.50",
-        "target": "136.83",
-        "rewardMultiplier": 2,
-        "riskPerShare": "6.11",
-        "volumeReliable": true,
-        "details": {
-          "price": 124.61,
-          "vwap": 123.87470219722316,
-          "rsi": "52.1",
-          "macdHist": "0.066",
-          "volume": 11950506,
-          "volSMA": 24580945,
-          "hvn": "119.74",
-          "atrPct": 0
-        }
-      },
-      "weekly": {
-        "score": 0,
-        "trend": "Bearish",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": -0.04168268124034981,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.04625349400493024,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 135.16,
-        "price": 124.61,
-        "pctFromHigh": -0.07805563776265165,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.19142652586361197,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": true,
-        "above200": true,
         "stacked": false,
         "sma200Rising": false,
         "passes": false,
@@ -755,12 +550,12 @@
           {
             "name": "MACD Momentum",
             "on": true,
-            "detail": "1.400"
+            "detail": "1.409"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "14,624,658"
+            "detail": "13,094,577"
           },
           {
             "name": "Higher Low",
@@ -785,19 +580,19 @@
           "prevPrice": 145.67999,
           "confirmed": false
         },
-        "stop": "155.73",
-        "target": "177.06",
+        "stop": "155.78",
+        "target": "173.75",
         "rewardMultiplier": 2,
-        "riskPerShare": "7.11",
+        "riskPerShare": "5.99",
         "volumeReliable": true,
         "details": {
-          "price": 162.84,
-          "vwap": 156.6328192936283,
-          "rsi": "56.4",
-          "macdHist": "1.400",
-          "volume": 9937425,
-          "volSMA": 14624658,
-          "hvn": "152.15",
+          "price": 161.77,
+          "vwap": 156.41827581693994,
+          "rsi": "54.2",
+          "macdHist": "1.409",
+          "volume": 6639896,
+          "volSMA": 13094577,
+          "hvn": "152.16",
           "atrPct": 0
         }
       },
@@ -807,21 +602,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": 0.008297213622291043,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.0037264008577106104,
+        "tickerReturn": -0.0020973413114552058,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.010675810915427648,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 188.5,
-        "price": 162.84,
-        "pctFromHigh": -0.13612732095490715,
+        "price": 161.77,
+        "pctFromHigh": -0.1418037135278514,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.34480723700780797,
+        "return12m1": 0.3399153737658674,
         "positive": true,
         "insufficient": false
       },
@@ -836,14 +631,14 @@
       }
     },
     {
-      "ticker": "BTC/USD",
+      "ticker": "AAPL",
       "cfg": {
-        "name": "Speculative"
+        "name": "Stable"
       },
       "autoClassified": false,
       "daily": {
         "score": 3,
-        "maxScore": 5,
+        "maxScore": 6,
         "conditions": [
           {
             "name": "VWAP Bias",
@@ -858,186 +653,82 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "854.380"
-          },
-          {
-            "name": "Volume (unavailable)",
-            "on": false,
-            "excluded": true,
-            "detail": "Feed has no reliable volume for this symbol"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$42507.00"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "4pct"
-          }
-        ],
-        "action": "Building — plan entry. Momentum aligning above VWAP. Watch for ATR expansion.",
-        "divergence": false,
-        "atr": {
-          "percentile": 4,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 42507,
-          "prevPrice": 40832.87,
-          "confirmed": true
-        },
-        "stop": "40146.06",
-        "target": "68462.95",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "8090.54",
-        "volumeReliable": false,
-        "details": {
-          "price": 48236.6,
-          "vwap": 48192.776666666665,
-          "rsi": "44.7",
-          "macdHist": "854.380",
-          "volume": 0,
-          "volSMA": "-",
-          "hvn": "41996.94",
-          "atrPct": 4
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.028055050857572126,
-        "spyReturn": 0.046581407249467015,
-        "excessReturn": -0.01852635639189489,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 87395.67,
-        "price": 48236.6,
-        "pctFromHigh": -0.44806647743532374,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": -0.3548964974008748,
-        "positive": false,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "ADBE",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 3,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": false,
-            "detail": "Below"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "1.197"
+            "detail": "0.587"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "4,454,616"
+            "detail": "43,217,324"
           },
           {
             "name": "Higher Low",
             "on": true,
-            "detail": "$203.23 (early)"
+            "detail": "$340.38 (early)"
           },
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "0pct"
+            "detail": "2pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 0,
+          "percentile": 2,
           "compressed": true,
           "expanded": false
         },
         "higherLow": {
-          "price": 203.23,
-          "prevPrice": 194.89,
+          "price": 340.38,
+          "prevPrice": 323.20001,
           "confirmed": false
         },
-        "stop": "199.75",
-        "target": "215.53",
+        "stop": "337.26",
+        "target": "345.42",
         "rewardMultiplier": 2,
-        "riskPerShare": "5.26",
+        "riskPerShare": "2.72",
         "volumeReliable": true,
         "details": {
-          "price": 205.0099945,
-          "vwap": 207.852256704967,
-          "rsi": "40.3",
-          "macdHist": "1.197",
-          "volume": 3096440,
-          "volSMA": 4454616,
-          "hvn": "246.53",
-          "atrPct": 0
+          "price": 339.98001,
+          "vwap": 339.32427073545483,
+          "rsi": "46.8",
+          "macdHist": "0.587",
+          "volume": 27437720,
+          "volSMA": 43217324,
+          "hvn": "269.84",
+          "atrPct": 2
         }
       },
       "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
+        "score": 0,
+        "trend": "Bearish",
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.09459875655163875,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.09916956931621919,
+        "tickerReturn": -0.03192001480679975,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.019146862579916893,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 356.67999,
-        "price": 205.0099945,
-        "pctFromHigh": -0.4252270936196897,
-        "nearHigh": false,
+        "high52w": 360.82999,
+        "price": 339.98001,
+        "pctFromHigh": -0.057783389900601154,
+        "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.33637649339673525,
-        "positive": false,
+        "return12m1": 0.2931034010409335,
+        "positive": true,
         "insufficient": false
       },
       "trend": {
         "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
+        "above150": true,
+        "above200": true,
+        "stacked": true,
+        "sma200Rising": true,
         "passes": false,
         "insufficient": false
       }
@@ -1065,12 +756,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "14.403"
+            "detail": "12.443"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "1,447,616"
+            "detail": "1,353,636"
           },
           {
             "name": "Higher Low",
@@ -1080,13 +771,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "14pct"
+            "detail": "6pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 14.000000000000002,
+          "percentile": 6,
           "compressed": true,
           "expanded": false
         },
@@ -1095,20 +786,20 @@
           "prevPrice": 1245.87,
           "confirmed": true
         },
-        "stop": "1302.82",
-        "target": "1520.20",
+        "stop": "1303.97",
+        "target": "1495.07",
         "rewardMultiplier": 2,
-        "riskPerShare": "72.46",
+        "riskPerShare": "63.70",
         "volumeReliable": true,
         "details": {
-          "price": 1375.28003,
-          "vwap": 1338.1134040702007,
-          "rsi": "50.1",
-          "macdHist": "14.403",
-          "volume": 837842,
-          "volSMA": 1447616,
+          "price": 1367.67004,
+          "vwap": 1340.080905421583,
+          "rsi": "49.3",
+          "macdHist": "12.443",
+          "volume": 618521,
+          "volSMA": 1353636,
           "hvn": "1394.00",
-          "atrPct": 14
+          "atrPct": 6
         }
       },
       "weekly": {
@@ -1117,121 +808,22 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": 0.04494239170902554,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.040371578944445104,
+        "tickerReturn": 0.02639402626641649,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.03916717849329934,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 1999.95996,
-        "price": 1375.28003,
-        "pctFromHigh": -0.3123462181712878,
+        "price": 1367.67004,
+        "pctFromHigh": -0.31615128934881276,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.2359076672104405,
+        "return12m1": 0.2346435272045029,
         "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "BBAI",
-      "cfg": {
-        "name": "Speculative"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 3,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": false,
-            "detail": "Below"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "0.017"
-          },
-          {
-            "name": "Volume > 1×SMA",
-            "on": true,
-            "detail": "25,844,980"
-          },
-          {
-            "name": "Higher Low",
-            "on": false,
-            "detail": "None"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "2pct"
-          }
-        ],
-        "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
-        "divergence": false,
-        "atr": {
-          "percentile": 2,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": null,
-        "stop": null,
-        "target": null,
-        "rewardMultiplier": 2.5,
-        "riskPerShare": null,
-        "volumeReliable": true,
-        "details": {
-          "price": 1.7,
-          "vwap": 1.7497463076759576,
-          "rsi": "45.9",
-          "macdHist": "0.017",
-          "volume": 31389519,
-          "volSMA": 25844980,
-          "hvn": "6.07",
-          "atrPct": 2
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": -0.10994764397905758,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.11451845674363802,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 6.62,
-        "price": 1.7,
-        "pctFromHigh": -0.743202416918429,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": -0.7033158813263525,
-        "positive": false,
         "insufficient": false
       },
       "trend": {
@@ -1267,12 +859,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "7.498"
+            "detail": "6.189"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "2,742,930"
+            "detail": "2,467,843"
           },
           {
             "name": "Higher Low",
@@ -1297,43 +889,43 @@
           "prevPrice": 508.10999,
           "confirmed": true
         },
-        "stop": "518.77",
-        "target": "714.46",
+        "stop": "518.94",
+        "target": "684.48",
         "rewardMultiplier": 2,
-        "riskPerShare": "65.23",
+        "riskPerShare": "55.18",
         "volumeReliable": true,
         "details": {
-          "price": 584,
-          "vwap": 565.6441505554462,
-          "rsi": "52.1",
-          "macdHist": "7.498",
-          "volume": 1271966,
-          "volSMA": 2742930,
+          "price": 574.12,
+          "vwap": 564.7169067178922,
+          "rsi": "48.7",
+          "macdHist": "6.189",
+          "volume": 1403384,
+          "volSMA": 2467843,
           "hvn": "578.78",
           "atrPct": 0
         }
       },
       "weekly": {
-        "score": 2,
-        "trend": "Bullish",
-        "bullish": true
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": 0.02047943207104394,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.015908619306463506,
-        "outperforming": true,
+        "tickerReturn": -0.026931763411946117,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.014158611185063263,
+        "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 1073.45996,
-        "price": 584,
-        "pctFromHigh": -0.45596480375476695,
+        "price": 574.12,
+        "pctFromHigh": -0.46516868686932666,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.03646656946826752,
+        "return12m1": -0.01093994246452611,
         "positive": false,
         "insufficient": false
       },
@@ -1344,208 +936,6 @@
         "stacked": false,
         "sma200Rising": false,
         "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "COST",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 3,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Near & rising"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "-0.418"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "1,984,842"
-          },
-          {
-            "name": "Higher Low",
-            "on": false,
-            "detail": "None"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "18pct"
-          }
-        ],
-        "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
-        "divergence": false,
-        "atr": {
-          "percentile": 18,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": null,
-        "stop": null,
-        "target": null,
-        "rewardMultiplier": 2,
-        "riskPerShare": null,
-        "volumeReliable": true,
-        "details": {
-          "price": 1056.82996,
-          "vwap": 1057.275245138979,
-          "rsi": "51.3",
-          "macdHist": "-0.418",
-          "volume": 1161681,
-          "volSMA": 1984842,
-          "hvn": "948.91",
-          "atrPct": 18
-        }
-      },
-      "weekly": {
-        "score": 0,
-        "trend": "Bearish",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": -0.02120902487119978,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.025779837635780213,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 1123.67004,
-        "price": 1056.82996,
-        "pctFromHigh": -0.059483725311391185,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.257010459884593,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": false,
-        "sma200Rising": true,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "CRWD",
-      "cfg": {
-        "name": "Speculative"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 3,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "2.231"
-          },
-          {
-            "name": "Volume > 1×SMA",
-            "on": false,
-            "detail": "8,987,192"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$222.05"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "12pct"
-          }
-        ],
-        "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
-        "divergence": false,
-        "atr": {
-          "percentile": 12,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 222.050003,
-          "prevPrice": 194.7,
-          "confirmed": true
-        },
-        "stop": "209.35",
-        "target": "397.58",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "53.78",
-        "volumeReliable": true,
-        "details": {
-          "price": 263.13,
-          "vwap": 249.95182850675283,
-          "rsi": "60.3",
-          "macdHist": "2.231",
-          "volume": 6211324,
-          "volSMA": 8987192,
-          "hvn": "100.78",
-          "atrPct": 12
-        }
-      },
-      "weekly": {
-        "score": 2,
-        "trend": "Bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.1185597211970871,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.11398890843250667,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 286.98999,
-        "price": 263.13,
-        "pctFromHigh": -0.08313875337603233,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.8055238055653691,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
-        "passes": true,
         "insufficient": false
       }
     },
@@ -1572,12 +962,12 @@
           {
             "name": "MACD Momentum",
             "on": true,
-            "detail": "1.853"
+            "detail": "1.867"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "7,972,324"
+            "detail": "7,295,652"
           },
           {
             "name": "Higher Low",
@@ -1604,12 +994,12 @@
         "riskPerShare": null,
         "volumeReliable": true,
         "details": {
-          "price": 215.13,
-          "vwap": 205.13160881477623,
-          "rsi": "59.8",
-          "macdHist": "1.853",
-          "volume": 5703819,
-          "volSMA": 7972324,
+          "price": 213.12,
+          "vwap": 204.81658138123038,
+          "rsi": "56.5",
+          "macdHist": "1.867",
+          "volume": 4583971,
+          "volSMA": 7295652,
           "hvn": "189.24",
           "atrPct": 0
         }
@@ -1620,134 +1010,31 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.014811971564131644,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.010241158799551212,
+        "tickerReturn": -0.0022939000983100465,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.010479252128572807,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 236.48,
-        "price": 215.13,
-        "pctFromHigh": -0.09028247631935045,
+        "price": 213.12,
+        "pctFromHigh": -0.09878213802435717,
         "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.41614447630597307,
+        "return12m1": 0.40400023816145186,
         "positive": true,
         "insufficient": false
       },
       "trend": {
-        "above50": true,
+        "above50": false,
         "above150": true,
         "above200": true,
         "stacked": true,
         "sma200Rising": true,
-        "passes": true,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "DIS",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 3,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "0.022"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "11,621,373"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$123.59"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "44pct"
-          }
-        ],
-        "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
-        "divergence": false,
-        "atr": {
-          "percentile": 44,
-          "compressed": false,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 123.59,
-          "prevPrice": 116.13,
-          "confirmed": true
-        },
-        "stop": "122.31",
-        "target": "161.88",
-        "rewardMultiplier": 2,
-        "riskPerShare": "13.19",
-        "volumeReliable": true,
-        "details": {
-          "price": 135.5,
-          "vwap": 130.77060864951866,
-          "rsi": "67.2",
-          "macdHist": "0.022",
-          "volume": 4917959,
-          "volSMA": 11621373,
-          "hvn": "104.41",
-          "atrPct": 44
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Cautiously bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.05373668247919742,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.049165869714616985,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 136.64,
-        "price": 135.5,
-        "pctFromHigh": -0.008343091334894515,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.12046495244804502,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
-        "passes": true,
+        "passes": false,
         "insufficient": false
       }
     },
@@ -1774,12 +1061,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "2.428"
+            "detail": "1.802"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "29,266,412"
+            "detail": "27,811,561"
           },
           {
             "name": "Higher Low",
@@ -1789,13 +1076,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "8pct"
+            "detail": "6pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 8,
+          "percentile": 6,
           "compressed": true,
           "expanded": false
         },
@@ -1804,43 +1091,43 @@
           "prevPrice": 259,
           "confirmed": false
         },
-        "stop": "282.43",
-        "target": "291.79",
+        "stop": "282.54",
+        "target": null,
         "rewardMultiplier": 2,
-        "riskPerShare": "3.12",
+        "riskPerShare": "-0.49",
         "volumeReliable": true,
         "details": {
-          "price": 285.54999,
-          "vwap": 282.25297997840795,
-          "rsi": "50.0",
-          "macdHist": "2.428",
-          "volume": 22603504,
-          "volSMA": 29266412,
+          "price": 282.049988,
+          "vwap": 281.1289490497353,
+          "rsi": "47.3",
+          "macdHist": "1.802",
+          "volume": 20935646,
+          "volSMA": 27811561,
           "hvn": "281.15",
-          "atrPct": 8
+          "atrPct": 6
         }
       },
       "weekly": {
-        "score": 2,
-        "trend": "Bullish",
-        "bullish": true
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.03255864615801614,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.03712945892259657,
+        "tickerReturn": -0.059770722722490774,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.04699757049560792,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 408.60999,
-        "price": 285.54999,
-        "pctFromHigh": -0.3011673796815394,
+        "price": 282.049988,
+        "pctFromHigh": -0.3097330097093319,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.12296264479721083,
+        "return12m1": -0.05868095420334219,
         "positive": false,
         "insufficient": false
       },
@@ -1855,7 +1142,110 @@
       }
     },
     {
-      "ticker": "GS",
+      "ticker": "HIMS",
+      "cfg": {
+        "name": "Speculative"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 3,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "0.322"
+          },
+          {
+            "name": "Volume > 1×SMA",
+            "on": true,
+            "detail": "9,585,477"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$12.87 (early)"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 12.865,
+          "prevPrice": 11.62,
+          "confirmed": false
+        },
+        "stop": "12.03",
+        "target": "12.94",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "0.26",
+        "volumeReliable": true,
+        "details": {
+          "price": 12.29,
+          "vwap": 13.283596121289694,
+          "rsi": "29.9",
+          "macdHist": "0.322",
+          "volume": 10063291,
+          "volSMA": 9585477,
+          "hvn": "28.51",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.20760799484203743,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.19483484261515457,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 39.049999,
+        "price": 12.29,
+        "pctFromHigh": -0.6852752800326576,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.5478005599883026,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "JPM",
       "cfg": {
         "name": "Stable"
       },
@@ -1877,17 +1267,17 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "4.913"
+            "detail": "1.911"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "1,688,753"
+            "detail": "7,489,012"
           },
           {
             "name": "Higher Low",
             "on": true,
-            "detail": "$803.66"
+            "detail": "$309.75 (early)"
           },
           {
             "name": "ATR Expanded",
@@ -1903,23 +1293,23 @@
           "expanded": false
         },
         "higherLow": {
-          "price": 803.65997,
-          "prevPrice": 770.090027,
-          "confirmed": true
+          "price": 309.75,
+          "prevPrice": 288.089996,
+          "confirmed": false
         },
-        "stop": "793.87",
-        "target": "853.12",
+        "stop": "306.96",
+        "target": "310.74",
         "rewardMultiplier": 2,
-        "riskPerShare": "19.75",
+        "riskPerShare": "1.26",
         "volumeReliable": true,
         "details": {
-          "price": 813.62,
-          "vwap": 812.480445636065,
-          "rsi": "46.3",
-          "macdHist": "4.913",
-          "volume": 1274875,
-          "volSMA": 1688753,
-          "hvn": "897.19",
+          "price": 308.22,
+          "vwap": 305.5300028117808,
+          "rsi": "45.0",
+          "macdHist": "1.911",
+          "volume": 4917706,
+          "volSMA": 7489012,
+          "hvn": "307.51",
           "atrPct": 0
         }
       },
@@ -1929,125 +1319,22 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.02036052808349387,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.0249313408480743,
+        "tickerReturn": -0.04902653571400238,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.036253383487119525,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 1153.98999,
-        "price": 813.62,
-        "pctFromHigh": -0.29495055672016707,
+        "high52w": 366.5,
+        "price": 308.22,
+        "pctFromHigh": -0.15901773533424277,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.10382119893727552,
+        "return12m1": -0.004447876447876441,
         "positive": false,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "INTC",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 3,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": false,
-            "detail": "1.014"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "86,351,689"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$55.36"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 55.36,
-          "prevPrice": 51.28,
-          "confirmed": true
-        },
-        "stop": "53.60",
-        "target": "65.30",
-        "rewardMultiplier": 2,
-        "riskPerShare": "3.90",
-        "volumeReliable": true,
-        "details": {
-          "price": 57.5,
-          "vwap": 56.9870886809883,
-          "rsi": "47.2",
-          "macdHist": "1.014",
-          "volume": 58823705,
-          "volSMA": 86351689,
-          "hvn": "46.57",
-          "atrPct": 0
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": -0.028716216216216263,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.0332870289807967,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 142.35001,
-        "price": 57.5,
-        "pctFromHigh": -0.5960660627983096,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.5856353591160219,
-        "positive": true,
         "insufficient": false
       },
       "trend": {
@@ -2061,7 +1348,7 @@
       }
     },
     {
-      "ticker": "JNJ",
+      "ticker": "KO",
       "cfg": {
         "name": "Stable"
       },
@@ -2072,8 +1359,8 @@
         "conditions": [
           {
             "name": "VWAP Bias",
-            "on": true,
-            "detail": "Near & rising"
+            "on": false,
+            "detail": "Below"
           },
           {
             "name": "RSI Momentum",
@@ -2083,17 +1370,17 @@
           {
             "name": "MACD Momentum",
             "on": true,
-            "detail": "0.407"
+            "detail": "0.045"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "6,778,722"
+            "detail": "15,436,423"
           },
           {
             "name": "Higher Low",
-            "on": false,
-            "detail": "None"
+            "on": true,
+            "detail": "$93.97 (early)"
           },
           {
             "name": "ATR Expanded",
@@ -2108,50 +1395,54 @@
           "compressed": true,
           "expanded": false
         },
-        "higherLow": null,
-        "stop": null,
-        "target": null,
+        "higherLow": {
+          "price": 93.97,
+          "prevPrice": 92.14,
+          "confirmed": false
+        },
+        "stop": "93.29",
+        "target": "95.75",
         "rewardMultiplier": 2,
-        "riskPerShare": null,
+        "riskPerShare": "0.82",
         "volumeReliable": true,
         "details": {
-          "price": 259.79999,
-          "vwap": 260.0884505899137,
-          "rsi": "46.4",
-          "macdHist": "0.407",
-          "volume": 4433100,
-          "volSMA": 6778722,
-          "hvn": "255.93",
+          "price": 94.11,
+          "vwap": 94.31453636514647,
+          "rsi": "47.7",
+          "macdHist": "0.045",
+          "volume": 8605005,
+          "volSMA": 15436423,
+          "hvn": "78.09",
           "atrPct": 0
         }
       },
       "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
+        "score": 0,
+        "trend": "Bearish",
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.0411868925740661,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.04575770533864654,
-        "outperforming": false,
+        "tickerReturn": 0.0013832730368162954,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.01415642526369915,
+        "outperforming": true,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 290.25,
-        "price": 259.79999,
-        "pctFromHigh": -0.10490959517657199,
-        "nearHigh": false,
+        "high52w": 100.56,
+        "price": 94.11,
+        "pctFromHigh": -0.06414081145584728,
+        "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.3269277561046093,
+        "return12m1": 0.3674458380843786,
         "positive": true,
         "insufficient": false
       },
       "trend": {
         "above50": false,
-        "above150": false,
+        "above150": true,
         "above200": true,
         "stacked": true,
         "sma200Rising": true,
@@ -2171,8 +1462,8 @@
         "conditions": [
           {
             "name": "VWAP Bias",
-            "on": true,
-            "detail": "Near & rising"
+            "on": false,
+            "detail": "Below"
           },
           {
             "name": "RSI Momentum",
@@ -2182,17 +1473,17 @@
           {
             "name": "MACD Momentum",
             "on": true,
-            "detail": "-3.081"
+            "detail": "-2.345"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "2,548,653"
+            "detail": "2,340,596"
           },
           {
             "name": "Higher Low",
-            "on": false,
-            "detail": "None"
+            "on": true,
+            "detail": "$1338.61 (early)"
           },
           {
             "name": "ATR Expanded",
@@ -2207,19 +1498,23 @@
           "compressed": true,
           "expanded": false
         },
-        "higherLow": null,
-        "stop": null,
-        "target": null,
+        "higherLow": {
+          "price": 1338.60999,
+          "prevPrice": 1285.34998,
+          "confirmed": false
+        },
+        "stop": "1323.91",
+        "target": "1372.03",
         "rewardMultiplier": 2,
-        "riskPerShare": null,
+        "riskPerShare": "16.04",
         "volumeReliable": true,
         "details": {
-          "price": 1350.39001,
-          "vwap": 1365.6373236237246,
-          "rsi": "48.4",
-          "macdHist": "-3.081",
-          "volume": 1434181,
-          "volSMA": 2548653,
+          "price": 1339.94995,
+          "vwap": 1363.2692140389377,
+          "rsi": "45.6",
+          "macdHist": "-2.345",
+          "volume": 1317063,
+          "volSMA": 2340596,
           "hvn": "1049.36",
           "atrPct": 0
         }
@@ -2230,21 +1525,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.03150635548175294,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.03607716824633338,
+        "tickerReturn": -0.026863909547136845,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.01409075732025399,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 1475.25,
-        "price": 1350.39001,
-        "pctFromHigh": -0.08463649550923567,
+        "price": 1339.94995,
+        "pctFromHigh": -0.09171330283002885,
         "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.29193226629552316,
+        "return12m1": 0.292556965923947,
         "positive": true,
         "insufficient": false
       },
@@ -2255,109 +1550,6 @@
         "stacked": true,
         "sma200Rising": true,
         "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "MRNA",
-      "cfg": {
-        "name": "Speculative"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 3,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "0.177"
-          },
-          {
-            "name": "Volume > 1×SMA",
-            "on": false,
-            "detail": "12,419,952"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$208.51"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "50pct"
-          }
-        ],
-        "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
-        "divergence": false,
-        "atr": {
-          "percentile": 50,
-          "compressed": false,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 208.50999,
-          "prevPrice": 189.98,
-          "confirmed": true
-        },
-        "stop": "189.74",
-        "target": "404.15",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "61.26",
-        "volumeReliable": true,
-        "details": {
-          "price": 251,
-          "vwap": 244.82699687165027,
-          "rsi": "56.1",
-          "macdHist": "0.177",
-          "volume": 8377269,
-          "volSMA": 12419952,
-          "hvn": "54.81",
-          "atrPct": 50
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Cautiously bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.02953240360951595,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.024961590844935516,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 282.5,
-        "price": 251,
-        "pctFromHigh": -0.11150442477876106,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 6.328205128205128,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
-        "passes": true,
         "insufficient": false
       }
     },
@@ -2384,12 +1576,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "4.818"
+            "detail": "4.694"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "24,321,779"
+            "detail": "22,494,276"
           },
           {
             "name": "Higher Low",
@@ -2399,13 +1591,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "20pct"
+            "detail": "18pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 20,
+          "percentile": 18,
           "compressed": true,
           "expanded": false
         },
@@ -2414,20 +1606,20 @@
           "prevPrice": 418.67001,
           "confirmed": false
         },
-        "stop": "448.35",
-        "target": "488.82",
+        "stop": "448.46",
+        "target": "489.59",
         "rewardMultiplier": 2,
-        "riskPerShare": "13.49",
+        "riskPerShare": "13.71",
         "volumeReliable": true,
         "details": {
-          "price": 461.84,
-          "vwap": 452.0731054472194,
-          "rsi": "47.5",
-          "macdHist": "4.818",
-          "volume": 11717714,
-          "volSMA": 24321779,
+          "price": 462.17001,
+          "vwap": 450.61974874961595,
+          "rsi": "47.7",
+          "macdHist": "4.694",
+          "volume": 14652285,
+          "volSMA": 22494276,
           "hvn": "396.44",
-          "atrPct": 20
+          "atrPct": 18
         }
       },
       "weekly": {
@@ -2436,21 +1628,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.05205256461304269,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.05662337737762312,
+        "tickerReturn": -0.027951836704493294,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.01517868447761044,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 559.15002,
-        "price": 461.84,
-        "pctFromHigh": -0.17403204242038667,
+        "price": 462.17001,
+        "pctFromHigh": -0.17344184303167876,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.010539091069264324,
+        "return12m1": 0.00020529664944992043,
         "positive": true,
         "insufficient": false
       },
@@ -2487,12 +1679,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "3.372"
+            "detail": "2.957"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "236,101,385"
+            "detail": "218,821,261"
           },
           {
             "name": "Higher Low",
@@ -2502,13 +1694,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "30pct"
+            "detail": "28pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 30,
+          "percentile": 28.000000000000004,
           "compressed": false,
           "expanded": false
         },
@@ -2517,20 +1709,20 @@
           "prevPrice": 118.25,
           "confirmed": true
         },
-        "stop": "129.62",
-        "target": "161.09",
+        "stop": "129.71",
+        "target": "150.59",
         "rewardMultiplier": 2,
-        "riskPerShare": "10.49",
+        "riskPerShare": "6.96",
         "volumeReliable": true,
         "details": {
-          "price": 140.11,
-          "vwap": 135.47328868495555,
-          "rsi": "46.2",
-          "macdHist": "3.372",
-          "volume": 134924561,
-          "volSMA": 236101385,
+          "price": 136.67,
+          "vwap": 134.51384848458198,
+          "rsi": "43.8",
+          "macdHist": "2.957",
+          "volume": 156153949,
+          "volSMA": 218821261,
           "hvn": "183.94",
-          "atrPct": 30
+          "atrPct": 28
         }
       },
       "weekly": {
@@ -2539,21 +1731,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.08154703375942311,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.08611784652400355,
+        "tickerReturn": -0.12765685836471566,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.1148837061378328,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 243.37,
-        "price": 140.11,
-        "pctFromHigh": -0.4242922299379545,
+        "price": 136.67,
+        "pctFromHigh": -0.43842708632945726,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.2101505799611609,
+        "return12m1": -0.1895122728721708,
         "positive": false,
         "insufficient": false
       },
@@ -2590,12 +1782,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "1.917"
+            "detail": "1.386"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "29,030,540"
+            "detail": "25,286,356"
           },
           {
             "name": "Higher Low",
@@ -2620,43 +1812,43 @@
           "prevPrice": 95.35,
           "confirmed": false
         },
-        "stop": "112.62",
-        "target": "120.54",
+        "stop": "112.66",
+        "target": "114.94",
         "rewardMultiplier": 2,
-        "riskPerShare": "2.64",
+        "riskPerShare": "0.76",
         "volumeReliable": true,
         "details": {
-          "price": 115.26,
-          "vwap": 107.24554492461463,
-          "rsi": "52.3",
-          "macdHist": "1.917",
-          "volume": 21041960,
-          "volSMA": 29030540,
-          "hvn": "146.44",
+          "price": 113.42,
+          "vwap": 107.37642969147159,
+          "rsi": "50.1",
+          "macdHist": "1.386",
+          "volume": 23573001,
+          "volSMA": 25286356,
+          "hvn": "145.87",
           "atrPct": 0
         }
       },
       "weekly": {
-        "score": 2,
-        "trend": "Bullish",
-        "bullish": true
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": 0.043643607388627374,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.03907279462404694,
+        "tickerReturn": 0.03835942506637369,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.05113257729325654,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 250.25,
-        "price": 115.26,
-        "pctFromHigh": -0.5394205794205794,
+        "price": 113.42,
+        "pctFromHigh": -0.5467732267732267,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.4589120935950254,
+        "return12m1": -0.4347425529736923,
         "positive": false,
         "insufficient": false
       },
@@ -2671,9 +1863,9 @@
       }
     },
     {
-      "ticker": "QCOM",
+      "ticker": "PLTR",
       "cfg": {
-        "name": "Stable"
+        "name": "Speculative"
       },
       "autoClassified": false,
       "daily": {
@@ -2687,89 +1879,89 @@
           },
           {
             "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
+            "on": false,
+            "detail": "Weak"
           },
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "1.079"
+            "detail": "2.263"
           },
           {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "9,942,376"
+            "name": "Volume > 1×SMA",
+            "on": true,
+            "detail": "19,404,925"
           },
           {
             "name": "Higher Low",
             "on": true,
-            "detail": "$157.71"
+            "detail": "$203.05 (early)"
           },
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "14pct"
+            "detail": "2pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 14.000000000000002,
+          "percentile": 2,
           "compressed": true,
           "expanded": false
         },
         "higherLow": {
-          "price": 157.71001,
-          "prevPrice": 145.82001,
-          "confirmed": true
+          "price": 203.050003,
+          "prevPrice": 202,
+          "confirmed": false
         },
-        "stop": "154.23",
-        "target": "180.78",
-        "rewardMultiplier": 2,
-        "riskPerShare": "8.85",
+        "stop": "195.61",
+        "target": "256.19",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "17.31",
         "volumeReliable": true,
         "details": {
-          "price": 163.080002,
-          "vwap": 161.36593950230062,
-          "rsi": "49.7",
-          "macdHist": "1.079",
-          "volume": 4097980,
-          "volSMA": 9942376,
-          "hvn": "173.71",
-          "atrPct": 14
+          "price": 212.92,
+          "vwap": 192.71501867265474,
+          "rsi": "70.6",
+          "macdHist": "2.263",
+          "volume": 21407427,
+          "volSMA": 19404925,
+          "hvn": "131.08",
+          "atrPct": 2
         }
       },
       "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
-        "bullish": false
+        "score": 2,
+        "trend": "Bullish",
+        "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": -0.04480757921864923,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.049378391983229665,
-        "outperforming": false,
+        "tickerReturn": 0.17928551647742993,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.1920586687043128,
+        "outperforming": true,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 259.92001,
-        "price": 163.080002,
-        "pctFromHigh": -0.3725761937297555,
-        "nearHigh": false,
+        "high52w": 216.17999,
+        "price": 212.92,
+        "pctFromHigh": -0.015079980344156812,
+        "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.025513414564384235,
-        "positive": true,
+        "return12m1": -0.08573130012657736,
+        "positive": false,
         "insufficient": false
       },
       "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
+        "above50": true,
+        "above150": true,
+        "above200": true,
+        "stacked": true,
         "sma200Rising": true,
-        "passes": false,
+        "passes": true,
         "insufficient": false
       }
     },
@@ -2796,12 +1988,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "4.837"
+            "detail": "3.836"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "39,789,910"
+            "detail": "37,596,257"
           },
           {
             "name": "Higher Low",
@@ -2811,14 +2003,14 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "26pct"
+            "detail": "24pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 26,
-          "compressed": false,
+          "percentile": 24,
+          "compressed": true,
           "expanded": false
         },
         "higherLow": {
@@ -2826,20 +2018,20 @@
           "prevPrice": 606.22998,
           "confirmed": true
         },
-        "stop": "619.02",
-        "target": "786.12",
+        "stop": "619.10",
+        "target": "770.69",
         "rewardMultiplier": 2,
-        "riskPerShare": "55.70",
+        "riskPerShare": "50.53",
         "volumeReliable": true,
         "details": {
-          "price": 674.71997,
-          "vwap": 657.0350477901329,
-          "rsi": "54.0",
-          "macdHist": "4.837",
-          "volume": 24774694,
-          "volSMA": 39789910,
+          "price": 669.63,
+          "vwap": 656.9494696772769,
+          "rsi": "51.9",
+          "macdHist": "3.836",
+          "volume": 29609309,
+          "volSMA": 37596257,
           "hvn": "622.96",
-          "atrPct": 26
+          "atrPct": 24
         }
       },
       "weekly": {
@@ -2848,26 +2040,26 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.025176554731396874,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.020605741966816443,
+        "tickerReturn": -0.000567170630779039,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.012205981596103815,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 762.85999,
-        "price": 674.71997,
-        "pctFromHigh": -0.11553892084443967,
+        "price": 669.63,
+        "pctFromHigh": -0.12221114126066572,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.04343711161523499,
+        "return12m1": 0.06004480809187114,
         "positive": true,
         "insufficient": false
       },
       "trend": {
-        "above50": true,
+        "above50": false,
         "above150": false,
         "above200": false,
         "stacked": false,
@@ -2899,12 +2091,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "4.346"
+            "detail": "3.578"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "52,041,436"
+            "detail": "50,413,144"
           },
           {
             "name": "Higher Low",
@@ -2914,13 +2106,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "30pct"
+            "detail": "28pct"
           }
         ],
         "action": "Building — watchlist. Divergence or structure forming. Set alerts.",
         "divergence": false,
         "atr": {
-          "percentile": 30,
+          "percentile": 28.000000000000004,
           "compressed": false,
           "expanded": false
         },
@@ -2929,20 +2121,20 @@
           "prevPrice": 686.75,
           "confirmed": true
         },
-        "stop": "682.31",
-        "target": "844.19",
+        "stop": "682.34",
+        "target": "824.15",
         "rewardMultiplier": 2,
-        "riskPerShare": "53.96",
+        "riskPerShare": "47.27",
         "volumeReliable": true,
         "details": {
-          "price": 736.27002,
-          "vwap": 719.6769547127899,
-          "rsi": "54.5",
-          "macdHist": "4.346",
-          "volume": 32443527,
-          "volSMA": 52041436,
+          "price": 729.60999,
+          "vwap": 719.5056844345497,
+          "rsi": "50.8",
+          "macdHist": "3.578",
+          "volume": 49914194,
+          "volSMA": 50413144,
           "hvn": "686.41",
-          "atrPct": 30
+          "atrPct": 28
         }
       },
       "weekly": {
@@ -2951,21 +2143,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.0045708127645804324,
-        "spyReturn": 0.0045708127645804324,
+        "tickerReturn": -0.012773152226882854,
+        "spyReturn": -0.012773152226882854,
         "excessReturn": 0,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 781.62,
-        "price": 736.27002,
-        "pctFromHigh": -0.05802049589314495,
+        "price": 729.60999,
+        "pctFromHigh": -0.06654129884086891,
         "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.05506223290985222,
+        "return12m1": 0.0655230083745878,
         "positive": true,
         "insufficient": false
       },
@@ -2975,6 +2167,109 @@
         "above200": false,
         "stacked": false,
         "sma200Rising": true,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 2,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "1.006"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "4,234,314"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$203.23 (early)"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 203.23,
+          "prevPrice": 194.89,
+          "confirmed": false
+        },
+        "stop": "199.84",
+        "target": "205.69",
+        "rewardMultiplier": 2,
+        "riskPerShare": "1.95",
+        "volumeReliable": true,
+        "details": {
+          "price": 201.78999,
+          "vwap": 207.235388868594,
+          "rsi": "37.7",
+          "macdHist": "1.006",
+          "volume": 3316126,
+          "volSMA": 4234314,
+          "hvn": "246.53",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 0,
+        "trend": "Bearish",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.0956798870664157,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.08290673483953284,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 355.26999,
+        "price": 201.78999,
+        "pctFromHigh": -0.4320094697556639,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.35884587722278855,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
         "passes": false,
         "insufficient": false
       }
@@ -3002,12 +2297,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "1.571"
+            "detail": "1.012"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "7,222,423"
+            "detail": "6,876,889"
           },
           {
             "name": "Higher Low",
@@ -3032,18 +2327,18 @@
           "prevPrice": 289.95001,
           "confirmed": true
         },
-        "stop": "281.29",
-        "target": "331.54",
+        "stop": "281.55",
+        "target": "310.29",
         "rewardMultiplier": 2,
-        "riskPerShare": "16.75",
+        "riskPerShare": "9.58",
         "volumeReliable": true,
         "details": {
-          "price": 298.040009,
-          "vwap": 314.49009290267173,
-          "rsi": "42.2",
-          "macdHist": "1.571",
-          "volume": 4676706,
-          "volSMA": 7222423,
+          "price": 291.13,
+          "vwap": 312.09502574729925,
+          "rsi": "40.4",
+          "macdHist": "1.012",
+          "volume": 5012903,
+          "volSMA": 6876889,
           "hvn": "324.06",
           "atrPct": 0
         }
@@ -3054,21 +2349,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.10128755239272683,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.10585836515730726,
+        "tickerReturn": -0.15751244356985764,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.14473929134297478,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 739.66998,
-        "price": 298.040009,
-        "pctFromHigh": -0.5970635323066646,
+        "price": 291.13,
+        "pctFromHigh": -0.6064055485934416,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.22962971094424248,
+        "return12m1": 0.2607109489775001,
         "positive": true,
         "insufficient": false
       },
@@ -3105,12 +2400,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "6.425"
+            "detail": "4.961"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "21,348,991"
+            "detail": "19,432,757"
           },
           {
             "name": "Higher Low",
@@ -3120,13 +2415,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "24pct"
+            "detail": "18pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 24,
+          "percentile": 18,
           "compressed": true,
           "expanded": false
         },
@@ -3135,20 +2430,20 @@
           "prevPrice": 402.69,
           "confirmed": true
         },
-        "stop": "447.59",
-        "target": "535.67",
+        "stop": "448.01",
+        "target": "523.13",
         "rewardMultiplier": 2,
-        "riskPerShare": "29.36",
+        "riskPerShare": "25.04",
         "volumeReliable": true,
         "details": {
-          "price": 476.95001,
-          "vwap": 456.8932748622532,
-          "rsi": "51.1",
-          "macdHist": "6.425",
-          "volume": 10841717,
-          "volSMA": 21348991,
+          "price": 473.049988,
+          "vwap": 457.5610344564502,
+          "rsi": "50.3",
+          "macdHist": "4.961",
+          "volume": 12925713,
+          "volSMA": 19432757,
           "hvn": "199.98",
-          "atrPct": 24
+          "atrPct": 18
         }
       },
       "weekly": {
@@ -3157,21 +2452,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.11494228341670965,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.11037147065212921,
+        "tickerReturn": 0.020163851193360907,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.03293700342024376,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 658.52002,
-        "price": 476.95001,
-        "pctFromHigh": -0.27572435838776777,
+        "price": 473.049988,
+        "pctFromHigh": -0.2816467629943886,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.9746964521746846,
+        "return12m1": 0.9840452669171186,
         "positive": true,
         "insufficient": false
       },
@@ -3208,12 +2503,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "2.080"
+            "detail": "1.701"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "38,436,468"
+            "detail": "35,629,048"
           },
           {
             "name": "Higher Low",
@@ -3223,13 +2518,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "12pct"
+            "detail": "10pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 12,
+          "percentile": 10,
           "compressed": true,
           "expanded": false
         },
@@ -3238,20 +2533,20 @@
           "prevPrice": 245.56,
           "confirmed": false
         },
-        "stop": "268.61",
-        "target": "284.75",
+        "stop": "268.65",
+        "target": "278.22",
         "rewardMultiplier": 2,
-        "riskPerShare": "5.38",
+        "riskPerShare": "3.19",
         "volumeReliable": true,
         "details": {
-          "price": 273.98999,
-          "vwap": 260.2624847890648,
-          "rsi": "63.4",
-          "macdHist": "2.080",
-          "volume": 18669711,
-          "volSMA": 38436468,
+          "price": 271.84,
+          "vwap": 260.7726149981704,
+          "rsi": "60.4",
+          "macdHist": "1.701",
+          "volume": 24244334,
+          "volSMA": 35629048,
           "hvn": "248.44",
-          "atrPct": 12
+          "atrPct": 10
         }
       },
       "weekly": {
@@ -3260,21 +2555,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.058939478199717024,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.05436866543513659,
+        "tickerReturn": 0.035659820342128085,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.04843297256901094,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 287.20001,
-        "price": 273.98999,
-        "pctFromHigh": -0.04599588976337446,
+        "price": 271.84,
+        "pctFromHigh": -0.05348192710717539,
         "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.09289523481851021,
+        "return12m1": 0.11492214502324712,
         "positive": true,
         "insufficient": false
       },
@@ -3311,12 +2606,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "3.301"
+            "detail": "2.688"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "7,341,763"
+            "detail": "6,902,039"
           },
           {
             "name": "Higher Low",
@@ -3326,14 +2621,14 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "26pct"
+            "detail": "24pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 26,
-          "compressed": false,
+          "percentile": 24,
+          "compressed": true,
           "expanded": false
         },
         "higherLow": {
@@ -3341,20 +2636,20 @@
           "prevPrice": 187.53999,
           "confirmed": false
         },
-        "stop": "216.18",
-        "target": "265.80",
+        "stop": "216.31",
+        "target": "267.10",
         "rewardMultiplier": 2,
-        "riskPerShare": "16.54",
+        "riskPerShare": "16.93",
         "volumeReliable": true,
         "details": {
-          "price": 232.72,
-          "vwap": 207.35874881462695,
-          "rsi": "67.7",
-          "macdHist": "3.301",
-          "volume": 4913368,
-          "volSMA": 7341763,
-          "hvn": "142.18",
-          "atrPct": 26
+          "price": 233.24001,
+          "vwap": 209.0200838932959,
+          "rsi": "67.9",
+          "macdHist": "2.688",
+          "volume": 4156348,
+          "volSMA": 6902039,
+          "hvn": "129.99",
+          "atrPct": 24
         }
       },
       "weekly": {
@@ -3363,21 +2658,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.2777686268050294,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.27319781404044896,
+        "tickerReturn": 0.19176331348611142,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.20453646571299428,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 237.45633,
-        "price": 232.72,
-        "pctFromHigh": -0.019946109669933876,
+        "high52w": 238.27991,
+        "price": 233.24001,
+        "pctFromHigh": -0.021151174683589517,
         "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.32531856796116493,
+        "return12m1": 0.357659437768128,
         "positive": true,
         "insufficient": false
       },
@@ -3414,12 +2709,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "5.321"
+            "detail": "3.894"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "32,525,563"
+            "detail": "30,151,674"
           },
           {
             "name": "Higher Low",
@@ -3429,13 +2724,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "34pct"
+            "detail": "32pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 34,
+          "percentile": 32,
           "compressed": false,
           "expanded": false
         },
@@ -3444,20 +2739,20 @@
           "prevPrice": 278,
           "confirmed": true
         },
-        "stop": "292.52",
-        "target": "608.90",
+        "stop": "292.70",
+        "target": "595.67",
         "rewardMultiplier": 2,
-        "riskPerShare": "105.46",
+        "riskPerShare": "100.99",
         "volumeReliable": true,
         "details": {
-          "price": 397.98001,
-          "vwap": 357.4477646138494,
-          "rsi": "64.6",
-          "macdHist": "5.321",
-          "volume": 13202966,
-          "volSMA": 32525563,
+          "price": 393.69,
+          "vwap": 359.166495482638,
+          "rsi": "62.5",
+          "macdHist": "3.894",
+          "volume": 16362770,
+          "volSMA": 30151674,
           "hvn": "337.68",
-          "atrPct": 34
+          "atrPct": 32
         }
       },
       "weekly": {
@@ -3466,21 +2761,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.22719710845504504,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.2226262956904646,
+        "tickerReturn": 0.15161180458701826,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.1643849568139011,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 495,
-        "price": 397.98001,
-        "pctFromHigh": -0.1959999797979798,
+        "price": 393.69,
+        "pctFromHigh": -0.20466666666666666,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.11299804049640763,
+        "return12m1": -0.07181092556138063,
         "positive": false,
         "insufficient": false
       },
@@ -3495,7 +2790,7 @@
       }
     },
     {
-      "ticker": "BABA",
+      "ticker": "BBAI",
       "cfg": {
         "name": "Speculative"
       },
@@ -3511,56 +2806,52 @@
           },
           {
             "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
+            "on": true,
+            "detail": "Oversold bounce"
           },
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.331"
+            "detail": "0.012"
           },
           {
             "name": "Volume > 1×SMA",
             "on": true,
-            "detail": "8,373,136"
+            "detail": "27,198,813"
           },
           {
             "name": "Higher Low",
-            "on": true,
-            "detail": "$82.74 (early)"
+            "on": false,
+            "detail": "None"
           },
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "0pct"
+            "detail": "2pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 0,
+          "percentile": 2,
           "compressed": true,
           "expanded": false
         },
-        "higherLow": {
-          "price": 82.74,
-          "prevPrice": 82.16,
-          "confirmed": false
-        },
-        "stop": "80.35",
-        "target": "85.01",
+        "higherLow": null,
+        "stop": null,
+        "target": null,
         "rewardMultiplier": 2.5,
-        "riskPerShare": "1.33",
+        "riskPerShare": null,
         "volumeReliable": true,
         "details": {
-          "price": 81.68,
-          "vwap": 85.32858834932581,
-          "rsi": "34.7",
-          "macdHist": "0.331",
-          "volume": 8873720,
-          "volSMA": 8373136,
-          "hvn": "108.88",
-          "atrPct": 0
+          "price": 1.58,
+          "vwap": 1.7231977217837007,
+          "rsi": "41.0",
+          "macdHist": "0.012",
+          "volume": 27487015,
+          "volSMA": 27198813,
+          "hvn": "6.13",
+          "atrPct": 2
         }
       },
       "weekly": {
@@ -3569,21 +2860,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.07213448906207527,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.0767053018266557,
+        "tickerReturn": -0.22926829268292673,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.21649514045604387,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 181.10001,
-        "price": 81.68,
-        "pctFromHigh": -0.5489784898410551,
+        "high52w": 6.62,
+        "price": 1.58,
+        "pctFromHigh": -0.7613293051359517,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.4109301490455761,
+        "return12m1": -0.6631393298059964,
         "positive": false,
         "insufficient": false
       },
@@ -3593,6 +2884,105 @@
         "above200": false,
         "stacked": false,
         "sma200Rising": false,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "COST",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 2,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": true,
+            "detail": "0.195"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "1,858,110"
+          },
+          {
+            "name": "Higher Low",
+            "on": false,
+            "detail": "None"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "4pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 4,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": null,
+        "stop": null,
+        "target": null,
+        "rewardMultiplier": 2,
+        "riskPerShare": null,
+        "volumeReliable": true,
+        "details": {
+          "price": 1053.82996,
+          "vwap": 1055.7953183098948,
+          "rsi": "50.1",
+          "macdHist": "0.195",
+          "volume": 1279790,
+          "volSMA": 1858110,
+          "hvn": "948.91",
+          "atrPct": 4
+        }
+      },
+      "weekly": {
+        "score": 0,
+        "trend": "Bearish",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.021568062807535492,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.008794910580652638,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 1123.67004,
+        "price": 1053.82996,
+        "pctFromHigh": -0.0621535482070875,
+        "nearHigh": true,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.24415784323753784,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": true,
+        "above200": true,
+        "stacked": false,
+        "sma200Rising": true,
         "passes": false,
         "insufficient": false
       }
@@ -3620,12 +3010,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "1.196"
+            "detail": "0.974"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "8,662,743"
+            "detail": "8,168,642"
           },
           {
             "name": "Higher Low",
@@ -3650,18 +3040,18 @@
           "prevPrice": 39.22,
           "confirmed": false
         },
-        "stop": "41.47",
-        "target": "53.93",
+        "stop": "41.48",
+        "target": "48.13",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "3.56",
+        "riskPerShare": "1.90",
         "volumeReliable": true,
         "details": {
-          "price": 45.029999,
-          "vwap": 45.66615114688131,
-          "rsi": "39.7",
-          "macdHist": "1.196",
-          "volume": 6461383,
-          "volSMA": 8662743,
+          "price": 43.38,
+          "vwap": 45.38467920117826,
+          "rsi": "36.8",
+          "macdHist": "0.974",
+          "volume": 7107979,
+          "volSMA": 8168642,
           "hvn": "85.21",
           "atrPct": 0
         }
@@ -3672,21 +3062,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.06866599793174777,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.0732368106963282,
+        "tickerReturn": -0.12399030694668821,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.11121715471980535,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 140,
-        "price": 45.029999,
-        "pctFromHigh": -0.67835715,
+        "price": 43.38,
+        "pctFromHigh": -0.6901428571428572,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.39350313768918416,
+        "return12m1": -0.3994534840392498,
         "positive": false,
         "insufficient": false
       },
@@ -3701,112 +3091,9 @@
       }
     },
     {
-      "ticker": "HIMS",
+      "ticker": "DIS",
       "cfg": {
-        "name": "Speculative"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 2,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": false,
-            "detail": "Below"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": true,
-            "detail": "Oversold bounce"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": false,
-            "detail": "0.363"
-          },
-          {
-            "name": "Volume > 1×SMA",
-            "on": false,
-            "detail": "9,397,046"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$12.87 (early)"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Weak signal. One layer alone is not enough.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 12.865,
-          "prevPrice": 11.62,
-          "confirmed": false
-        },
-        "stop": "12.01",
-        "target": "14.07",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "0.59",
-        "volumeReliable": true,
-        "details": {
-          "price": 12.6,
-          "vwap": 13.441229903308178,
-          "rsi": "31.4",
-          "macdHist": "0.363",
-          "volume": 7633316,
-          "volSMA": 9397046,
-          "hvn": "28.96",
-          "atrPct": 0
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
-        "bullish": false
-      },
-      "relativeStrength": {
-        "tickerReturn": -0.18287937743190663,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.18745019019648707,
-        "outperforming": false,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 39.049999,
-        "price": 12.6,
-        "pctFromHigh": -0.6773367394964593,
-        "nearHigh": false,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": -0.5628096764791606,
-        "positive": false,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": false,
-        "above150": false,
-        "above200": false,
-        "stacked": false,
-        "sma200Rising": false,
-        "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "LCID",
-      "cfg": {
-        "name": "Speculative"
+        "name": "Stable"
       },
       "autoClassified": false,
       "daily": {
@@ -3826,12 +3113,420 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.024"
+            "detail": "-0.030"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "9,781,135"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$123.59"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "34pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 34,
+          "compressed": false,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 123.59,
+          "prevPrice": 116.13,
+          "confirmed": true
+        },
+        "stop": "122.35",
+        "target": "159.88",
+        "rewardMultiplier": 2,
+        "riskPerShare": "12.51",
+        "volumeReliable": true,
+        "details": {
+          "price": 134.86,
+          "vwap": 130.92941978554092,
+          "rsi": "65.0",
+          "macdHist": "-0.030",
+          "volume": 5939114,
+          "volSMA": 9781135,
+          "hvn": "104.41",
+          "atrPct": 34
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Cautiously bullish",
+        "bullish": true
+      },
+      "relativeStrength": {
+        "tickerReturn": 0.0296228431821654,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.04239599540904825,
+        "outperforming": true,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 136.64,
+        "price": 134.86,
+        "pctFromHigh": -0.013026932084308935,
+        "nearHigh": true,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.12610561345126547,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": true,
+        "above150": true,
+        "above200": true,
+        "stacked": true,
+        "sma200Rising": true,
+        "passes": true,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "GS",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 2,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "3.873"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "1,539,722"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$803.66"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 803.65997,
+          "prevPrice": 770.090027,
+          "confirmed": true
+        },
+        "stop": "793.95",
+        "target": "821.19",
+        "rewardMultiplier": 2,
+        "riskPerShare": "9.08",
+        "volumeReliable": true,
+        "details": {
+          "price": 803.030029,
+          "vwap": 810.1230906203249,
+          "rsi": "43.1",
+          "macdHist": "3.873",
+          "volume": 1184796,
+          "volSMA": 1539722,
+          "hvn": "897.19",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.05416832338064305,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.041395171153760194,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 1153.98999,
+        "price": 803.030029,
+        "pctFromHigh": -0.30412738762144725,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.06910036168822836,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "INTC",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 2,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "0.866"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "80,929,331"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$55.36"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 55.36,
+          "prevPrice": 51.28,
+          "confirmed": true
+        },
+        "stop": "53.65",
+        "target": "62.41",
+        "rewardMultiplier": 2,
+        "riskPerShare": "2.92",
+        "volumeReliable": true,
+        "details": {
+          "price": 56.57,
+          "vwap": 56.70207463567379,
+          "rsi": "45.7",
+          "macdHist": "0.866",
+          "volume": 55790983,
+          "volSMA": 80929331,
+          "hvn": "46.57",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.095458906299968,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.08268575407308515,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 142.35001,
+        "price": 56.57,
+        "pctFromHigh": -0.6025992551739195,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.6139585605234461,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": true,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "JNJ",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 2,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": true,
+            "detail": "0.500"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "5,969,953"
+          },
+          {
+            "name": "Higher Low",
+            "on": false,
+            "detail": "None"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": null,
+        "stop": null,
+        "target": null,
+        "rewardMultiplier": 2,
+        "riskPerShare": null,
+        "volumeReliable": true,
+        "details": {
+          "price": 257.92999,
+          "vwap": 259.45872387773585,
+          "rsi": "43.5",
+          "macdHist": "0.500",
+          "volume": 3723475,
+          "volSMA": 5969953,
+          "hvn": "255.93",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 0,
+        "trend": "Bearish",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.02964527293931766,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.016872120712434803,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 290.25,
+        "price": 257.92999,
+        "pctFromHigh": -0.11135231696813101,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.3054537964925805,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": true,
+        "stacked": true,
+        "sma200Rising": true,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "LCID",
+      "cfg": {
+        "name": "Speculative"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 2,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": false,
+            "detail": "Weak"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "0.008"
           },
           {
             "name": "Volume > 1×SMA",
-            "on": false,
-            "detail": "10,489,180"
+            "on": true,
+            "detail": "11,185,307"
           },
           {
             "name": "Higher Low",
@@ -3857,17 +3552,17 @@
           "confirmed": true
         },
         "stop": "2.27",
-        "target": "4.19",
+        "target": "3.74",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "0.55",
+        "riskPerShare": "0.42",
         "volumeReliable": true,
         "details": {
-          "price": 2.82,
-          "vwap": 2.7957529278322597,
-          "rsi": "47.3",
-          "macdHist": "0.024",
-          "volume": 9328720,
-          "volSMA": 10489180,
+          "price": 2.69,
+          "vwap": 2.7911523030917467,
+          "rsi": "43.5",
+          "macdHist": "0.008",
+          "volume": 13853363,
+          "volSMA": 11185307,
           "hvn": "6.30",
           "atrPct": 0
         }
@@ -3878,21 +3573,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": 0.025454545454545396,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.020883732689964962,
-        "outperforming": true,
+        "tickerReturn": -0.04946996466431099,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.03669681243742814,
+        "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 12.17,
-        "price": 2.82,
-        "pctFromHigh": -0.7682826622843056,
+        "price": 2.69,
+        "pctFromHigh": -0.7789646672144618,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.7721297107800176,
+        "return12m1": -0.7524752475247525,
         "positive": false,
         "insufficient": false
       },
@@ -3929,12 +3624,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "1.532"
+            "detail": "1.104"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "11,995,428"
+            "detail": "11,456,901"
           },
           {
             "name": "Higher Low",
@@ -3959,18 +3654,18 @@
           "prevPrice": 171.21001,
           "confirmed": true
         },
-        "stop": "169.34",
-        "target": "204.98",
+        "stop": "169.50",
+        "target": "188.52",
         "rewardMultiplier": 2,
-        "riskPerShare": "11.88",
+        "riskPerShare": "6.34",
         "volumeReliable": true,
         "details": {
-          "price": 181.22,
-          "vwap": 189.04094928650375,
-          "rsi": "43.3",
-          "macdHist": "1.532",
-          "volume": 7983055,
-          "volSMA": 11995428,
+          "price": 175.84,
+          "vwap": 187.8299608043524,
+          "rsi": "41.1",
+          "macdHist": "1.104",
+          "volume": 9374608,
+          "volSMA": 11456901,
           "hvn": "233.98",
           "atrPct": 0
         }
@@ -3981,21 +3676,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.08511713363169296,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.0896879463962734,
+        "tickerReturn": -0.15110553249010325,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.1383323802632204,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 438.5,
-        "price": 181.22,
-        "pctFromHigh": -0.5867274800456099,
+        "price": 175.84,
+        "pctFromHigh": -0.5989965792474343,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.08210250140552863,
+        "return12m1": 0.12628647296298404,
         "positive": true,
         "insufficient": false
       },
@@ -4006,105 +3701,6 @@
         "stacked": false,
         "sma200Rising": false,
         "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "MA",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 2,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "1.829"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "2,983,635"
-          },
-          {
-            "name": "Higher Low",
-            "on": false,
-            "detail": "None"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "16pct"
-          }
-        ],
-        "action": "Weak signal. One layer alone is not enough.",
-        "divergence": false,
-        "atr": {
-          "percentile": 16,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": null,
-        "stop": null,
-        "target": null,
-        "rewardMultiplier": 2,
-        "riskPerShare": null,
-        "volumeReliable": true,
-        "details": {
-          "price": 683.17999,
-          "vwap": 662.3863904829069,
-          "rsi": "63.3",
-          "macdHist": "1.829",
-          "volume": 2422911,
-          "volSMA": 2983635,
-          "hvn": "492.20",
-          "atrPct": 16
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Cautiously bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.029242010659053158,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.024671197894472724,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 686,
-        "price": 683.17999,
-        "pctFromHigh": -0.004110801749271173,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.1507247118952627,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
-        "passes": true,
         "insufficient": false
       }
     },
@@ -4131,12 +3727,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.107"
+            "detail": "0.087"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "28,157,171"
+            "detail": "26,987,180"
           },
           {
             "name": "Higher Low",
@@ -4162,18 +3758,18 @@
           "confirmed": true
         },
         "stop": "3.75",
-        "target": "7.22",
+        "target": "6.27",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "0.99",
+        "riskPerShare": "0.72",
         "volumeReliable": true,
         "details": {
-          "price": 4.74,
-          "vwap": 5.03484805723217,
-          "rsi": "42.6",
-          "macdHist": "0.107",
-          "volume": 22796935,
-          "volSMA": 28157171,
-          "hvn": "11.71",
+          "price": 4.47,
+          "vwap": 4.9489058651777516,
+          "rsi": "39.6",
+          "macdHist": "0.087",
+          "volume": 23612717,
+          "volSMA": 26987180,
+          "hvn": "11.27",
           "atrPct": 0
         }
       },
@@ -4183,21 +3779,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.1785095320623916,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.18308034482697202,
+        "tickerReturn": -0.2755267423014587,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.2627535900745758,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 16.43,
-        "price": 4.74,
-        "pctFromHigh": -0.7115033475349969,
+        "price": 4.47,
+        "pctFromHigh": -0.7279367011564213,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.4171011470281543,
+        "return12m1": -0.3919915700737619,
         "positive": false,
         "insufficient": false
       },
@@ -4234,12 +3830,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "13.910"
+            "detail": "10.101"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "390,129"
+            "detail": "344,237"
           },
           {
             "name": "Higher Low",
@@ -4264,18 +3860,18 @@
           "prevPrice": 1333.54004,
           "confirmed": true
         },
-        "stop": "1314.50",
-        "target": "1941.63",
+        "stop": "1315.18",
+        "target": "1839.62",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "179.18",
+        "riskPerShare": "149.84",
         "volumeReliable": true,
         "details": {
-          "price": 1493.68005,
-          "vwap": 1469.4584989651707,
-          "rsi": "49.7",
-          "macdHist": "13.910",
-          "volume": 286457,
-          "volSMA": 390129,
+          "price": 1465.02002,
+          "vwap": 1464.1235053136752,
+          "rsi": "45.5",
+          "macdHist": "10.101",
+          "volume": 229429,
+          "volSMA": 344237,
           "hvn": "1853.41",
           "atrPct": 0
         }
@@ -4286,21 +3882,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.03133589494163428,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.035906707706214715,
+        "tickerReturn": -0.0554595734713977,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.04268642124451484,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 2342,
-        "price": 1493.68005,
-        "pctFromHigh": -0.3622203031596926,
+        "price": 1465.02002,
+        "pctFromHigh": -0.3744577198975235,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.23572197846591936,
+        "return12m1": -0.23472804907360484,
         "positive": false,
         "insufficient": false
       },
@@ -4337,12 +3933,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "5.655"
+            "detail": "2.922"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "11,599,049"
+            "detail": "11,474,915"
           },
           {
             "name": "Higher Low",
@@ -4352,13 +3948,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "2pct"
+            "detail": "4pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 2,
+          "percentile": 4,
           "compressed": true,
           "expanded": false
         },
@@ -4367,20 +3963,20 @@
           "prevPrice": 558.67999,
           "confirmed": true
         },
-        "stop": "611.64",
-        "target": "942.93",
+        "stop": "611.57",
+        "target": "892.43",
         "rewardMultiplier": 2,
-        "riskPerShare": "110.43",
+        "riskPerShare": "93.62",
         "volumeReliable": true,
         "details": {
-          "price": 722.070007,
-          "vwap": 678.3310334035057,
-          "rsi": "63.0",
-          "macdHist": "5.655",
-          "volume": 6102143,
-          "volSMA": 11599049,
+          "price": 705.19,
+          "vwap": 681.7508160353176,
+          "rsi": "57.0",
+          "macdHist": "2.922",
+          "volume": 10554135,
+          "volSMA": 11474915,
           "hvn": "669.51",
-          "atrPct": 2
+          "atrPct": 4
         }
       },
       "weekly": {
@@ -4389,21 +3985,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.13986462057546317,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.13529380781088274,
+        "tickerReturn": 0.08830660778924689,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.10107976001612974,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 779.82001,
-        "price": 722.070007,
-        "pctFromHigh": -0.07405555417845715,
+        "price": 705.19,
+        "pctFromHigh": -0.09570158375392286,
         "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.051757091219740765,
+        "return12m1": -0.038288162868724385,
         "positive": false,
         "insufficient": false
       },
@@ -4440,12 +4036,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.632"
+            "detail": "0.446"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "42,158,563"
+            "detail": "39,356,949"
           },
           {
             "name": "Higher Low",
@@ -4470,18 +4066,18 @@
           "prevPrice": 57.93,
           "confirmed": true
         },
-        "stop": "57.03",
-        "target": "75.03",
+        "stop": "57.07",
+        "target": "72.70",
         "rewardMultiplier": 2,
-        "riskPerShare": "6.00",
+        "riskPerShare": "5.21",
         "volumeReliable": true,
         "details": {
-          "price": 63.029999,
-          "vwap": 60.99586086109216,
-          "rsi": "53.6",
-          "macdHist": "0.632",
-          "volume": 32682566,
-          "volSMA": 42158563,
+          "price": 62.28,
+          "vwap": 61.037751235966816,
+          "rsi": "50.9",
+          "macdHist": "0.446",
+          "volume": 26306437,
+          "volSMA": 39356949,
           "hvn": "95.83",
           "atrPct": 0
         }
@@ -4492,21 +4088,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.0235465898018837,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.01897577703730327,
+        "tickerReturn": 0.020648967551622384,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.03342211977850524,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
         "high52w": 108.95,
-        "price": 63.029999,
-        "pctFromHigh": -0.42147775126204684,
+        "price": 62.28,
+        "pctFromHigh": -0.4283616337769619,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.35503334391870434,
+        "return12m1": -0.3459373340414233,
         "positive": false,
         "insufficient": false
       },
@@ -4521,9 +4117,9 @@
       }
     },
     {
-      "ticker": "NIO",
+      "ticker": "QCOM",
       "cfg": {
-        "name": "Speculative"
+        "name": "Stable"
       },
       "autoClassified": false,
       "daily": {
@@ -4537,79 +4133,79 @@
           },
           {
             "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
+            "on": true,
+            "detail": "Oversold bounce"
           },
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.025"
+            "detail": "0.766"
           },
           {
-            "name": "Volume > 1×SMA",
-            "on": true,
-            "detail": "41,554,567"
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "8,883,138"
           },
           {
             "name": "Higher Low",
             "on": true,
-            "detail": "$2.60 (early)"
+            "detail": "$157.71"
           },
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "52pct"
+            "detail": "10pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 52,
-          "compressed": false,
+          "percentile": 10,
+          "compressed": true,
           "expanded": false
         },
         "higherLow": {
-          "price": 2.6,
-          "prevPrice": 2.49,
-          "confirmed": false
+          "price": 157.71001,
+          "prevPrice": 145.82001,
+          "confirmed": true
         },
-        "stop": "2.45",
-        "target": "2.73",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "0.08",
+        "stop": "154.30",
+        "target": "172.54",
+        "rewardMultiplier": 2,
+        "riskPerShare": "6.08",
         "volumeReliable": true,
         "details": {
-          "price": 2.53,
-          "vwap": 2.5655161932400192,
-          "rsi": "43.4",
-          "macdHist": "0.025",
-          "volume": 61144704,
-          "volSMA": 41554567,
-          "hvn": "4.76",
-          "atrPct": 52
+          "price": 160.38,
+          "vwap": 160.88199634378765,
+          "rsi": "47.4",
+          "macdHist": "0.766",
+          "volume": 5068340,
+          "volSMA": 8883138,
+          "hvn": "173.71",
+          "atrPct": 10
         }
       },
       "weekly": {
-        "score": 1,
-        "trend": "Bearish, improving",
+        "score": 0,
+        "trend": "Bearish",
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.12456747404844301,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.12913828681302345,
+        "tickerReturn": -0.060291791175953555,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.0475186389490707,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 7,
-        "price": 2.53,
-        "pctFromHigh": -0.6385714285714287,
+        "high52w": 259.92001,
+        "price": 160.38,
+        "pctFromHigh": -0.3829640126591254,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.4411764705882352,
+        "return12m1": -0.01556818402630372,
         "positive": false,
         "insufficient": false
       },
@@ -4618,210 +4214,8 @@
         "above150": false,
         "above200": false,
         "stacked": false,
-        "sma200Rising": false,
+        "sma200Rising": true,
         "passes": false,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "PG",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 2,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "-0.241"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "8,975,922"
-          },
-          {
-            "name": "Higher Low",
-            "on": false,
-            "detail": "None"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Weak signal. One layer alone is not enough.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": null,
-        "stop": null,
-        "target": null,
-        "rewardMultiplier": 2,
-        "riskPerShare": null,
-        "volumeReliable": true,
-        "details": {
-          "price": 175.31,
-          "vwap": 174.09684820402086,
-          "rsi": "58.9",
-          "macdHist": "-0.241",
-          "volume": 3528698,
-          "volSMA": 8975922,
-          "hvn": "144.73",
-          "atrPct": 0
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Cautiously bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.013586897919351363,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.00901608515477093,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 178.24001,
-        "price": 175.31,
-        "pctFromHigh": -0.01643856505618469,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.19427931502837398,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
-        "passes": true,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "PLTR",
-      "cfg": {
-        "name": "Speculative"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 2,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": false,
-            "detail": "2.401"
-          },
-          {
-            "name": "Volume > 1×SMA",
-            "on": false,
-            "detail": "18,979,913"
-          },
-          {
-            "name": "Higher Low",
-            "on": true,
-            "detail": "$203.05 (early)"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "0pct"
-          }
-        ],
-        "action": "Weak signal. One layer alone is not enough.",
-        "divergence": false,
-        "atr": {
-          "percentile": 0,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": {
-          "price": 203.050003,
-          "prevPrice": 202,
-          "confirmed": false
-        },
-        "stop": "195.64",
-        "target": "240.76",
-        "rewardMultiplier": 2.5,
-        "riskPerShare": "12.89",
-        "volumeReliable": true,
-        "details": {
-          "price": 208.53,
-          "vwap": 190.42134374805542,
-          "rsi": "68.2",
-          "macdHist": "2.401",
-          "volume": 11335317,
-          "volSMA": 18979913,
-          "hvn": "135.68",
-          "atrPct": 0
-        }
-      },
-      "weekly": {
-        "score": 2,
-        "trend": "Bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.23837520042757895,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.23380438766299852,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 212.94,
-        "price": 208.53,
-        "pctFromHigh": -0.020710059171597617,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": -0.08764776176950032,
-        "positive": false,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
-        "passes": true,
         "insufficient": false
       }
     },
@@ -4847,13 +4241,13 @@
           },
           {
             "name": "MACD Momentum",
-            "on": true,
-            "detail": "0.001"
+            "on": false,
+            "detail": "-0.049"
           },
           {
             "name": "Volume > 1×SMA",
-            "on": false,
-            "detail": "11,109,266"
+            "on": true,
+            "detail": "11,260,831"
           },
           {
             "name": "Higher Low",
@@ -4863,13 +4257,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "2pct"
+            "detail": "0pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 2,
+          "percentile": 0,
           "compressed": true,
           "expanded": false
         },
@@ -4878,43 +4272,43 @@
           "prevPrice": 15.655,
           "confirmed": true
         },
-        "stop": "15.47",
-        "target": "23.66",
+        "stop": "15.48",
+        "target": "20.80",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "2.34",
+        "riskPerShare": "1.52",
         "volumeReliable": true,
         "details": {
-          "price": 17.81,
-          "vwap": 18.151483720889548,
-          "rsi": "51.5",
-          "macdHist": "0.001",
-          "volume": 7956192,
-          "volSMA": 11109266,
+          "price": 17,
+          "vwap": 17.97095935962074,
+          "rsi": "47.2",
+          "macdHist": "-0.049",
+          "volume": 12610082,
+          "volSMA": 11260831,
           "hvn": "16.68",
-          "atrPct": 2
+          "atrPct": 0
         }
       },
       "weekly": {
-        "score": 2,
-        "trend": "Bullish",
+        "score": 1,
+        "trend": "Cautiously bullish",
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": -0.05416887944768984,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.058739692212270274,
+        "tickerReturn": -0.1452991452991453,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.13252599307226245,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 30.32,
-        "price": 17.81,
-        "pctFromHigh": -0.4125989445910291,
+        "price": 17,
+        "pctFromHigh": -0.43931398416886547,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 0.31324404761904756,
+        "return12m1": 0.42543527630582867,
         "positive": true,
         "insufficient": false
       },
@@ -4951,12 +4345,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.143"
+            "detail": "0.110"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "29,745,797"
+            "detail": "29,467,990"
           },
           {
             "name": "Higher Low",
@@ -4966,14 +4360,14 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "44pct"
+            "detail": "34pct"
           }
         ],
         "action": "Weak signal. One layer alone is not enough.",
         "divergence": false,
         "atr": {
-          "percentile": 44,
-          "compressed": false,
+          "percentile": 34,
+          "compressed": true,
           "expanded": false
         },
         "higherLow": {
@@ -4981,20 +4375,20 @@
           "prevPrice": 10.284,
           "confirmed": true
         },
-        "stop": "10.14",
-        "target": "19.45",
+        "stop": "10.16",
+        "target": "19.16",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "2.66",
+        "riskPerShare": "2.57",
         "volumeReliable": true,
         "details": {
-          "price": 12.8,
-          "vwap": 12.190046324768277,
-          "rsi": "53.9",
-          "macdHist": "0.143",
-          "volume": 23906473,
-          "volSMA": 29745797,
+          "price": 12.73,
+          "vwap": 12.201550490297231,
+          "rsi": "53.1",
+          "macdHist": "0.110",
+          "volume": 25618808,
+          "volSMA": 29467990,
           "hvn": "14.94",
-          "atrPct": 44
+          "atrPct": 34
         }
       },
       "weekly": {
@@ -5003,21 +4397,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.04575163398692814,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.04118082122234771,
+        "tickerReturn": 0.02166934189406096,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.034442494120943815,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 21.040001,
-        "price": 12.8,
-        "pctFromHigh": -0.391635009903279,
+        "high52w": 20.95,
+        "price": 12.73,
+        "pctFromHigh": -0.39236276849642,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.4172248803827751,
+        "return12m1": -0.40783744557329465,
         "positive": false,
         "insufficient": false
       },
@@ -5054,12 +4448,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.139"
+            "detail": "0.111"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "46,450,202"
+            "detail": "45,329,208"
           },
           {
             "name": "Higher Low",
@@ -5084,18 +4478,18 @@
           "prevPrice": 11.7,
           "confirmed": false
         },
-        "stop": "12.26",
-        "target": "14.08",
+        "stop": "12.28",
+        "target": "13.75",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "0.52",
+        "riskPerShare": "0.42",
         "volumeReliable": true,
         "details": {
-          "price": 12.78,
-          "vwap": 12.948592582982647,
-          "rsi": "43.2",
-          "macdHist": "0.139",
-          "volume": 41149521,
-          "volSMA": 46450202,
+          "price": 12.7,
+          "vwap": 12.89884811644344,
+          "rsi": "42.4",
+          "macdHist": "0.111",
+          "volume": 42232175,
+          "volSMA": 45329208,
           "hvn": "17.48",
           "atrPct": 0
         }
@@ -5106,21 +4500,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.0519287833827894,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.05649959614736983,
+        "tickerReturn": -0.08303249097472927,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.07025933874784641,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 29.86,
-        "price": 12.78,
-        "pctFromHigh": -0.5720026791694575,
+        "price": 12.7,
+        "pctFromHigh": -0.5746818486269256,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.5060953084595493,
+        "return12m1": -0.49739000745712153,
         "positive": false,
         "insufficient": false
       },
@@ -5135,112 +4529,13 @@
       }
     },
     {
-      "ticker": "V",
+      "ticker": "UNH",
       "cfg": {
         "name": "Stable"
       },
       "autoClassified": false,
       "daily": {
         "score": 2,
-        "maxScore": 6,
-        "conditions": [
-          {
-            "name": "VWAP Bias",
-            "on": true,
-            "detail": "Above"
-          },
-          {
-            "name": "RSI Momentum",
-            "on": false,
-            "detail": "Weak"
-          },
-          {
-            "name": "MACD Momentum",
-            "on": true,
-            "detail": "1.455"
-          },
-          {
-            "name": "Volume > 1.1×SMA",
-            "on": false,
-            "detail": "5,502,981"
-          },
-          {
-            "name": "Higher Low",
-            "on": false,
-            "detail": "None"
-          },
-          {
-            "name": "ATR Expanded",
-            "on": false,
-            "detail": "14pct"
-          }
-        ],
-        "action": "Weak signal. One layer alone is not enough.",
-        "divergence": false,
-        "atr": {
-          "percentile": 14.000000000000002,
-          "compressed": true,
-          "expanded": false
-        },
-        "higherLow": null,
-        "stop": null,
-        "target": null,
-        "rewardMultiplier": 2,
-        "riskPerShare": null,
-        "volumeReliable": true,
-        "details": {
-          "price": 446.89001,
-          "vwap": 430.5668514566482,
-          "rsi": "66.0",
-          "macdHist": "1.455",
-          "volume": 4064330,
-          "volSMA": 5502981,
-          "hvn": "328.71",
-          "atrPct": 14
-        }
-      },
-      "weekly": {
-        "score": 1,
-        "trend": "Cautiously bullish",
-        "bullish": true
-      },
-      "relativeStrength": {
-        "tickerReturn": 0.04230906122448984,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.037738248459909404,
-        "outperforming": true,
-        "insufficient": false
-      },
-      "high52w": {
-        "high52w": 448.63,
-        "price": 446.89001,
-        "pctFromHigh": -0.0038784521766265685,
-        "nearHigh": true,
-        "insufficient": false
-      },
-      "momentum": {
-        "return12m1": 0.21002816901408453,
-        "positive": true,
-        "insufficient": false
-      },
-      "trend": {
-        "above50": true,
-        "above150": true,
-        "above200": true,
-        "stacked": true,
-        "sma200Rising": true,
-        "passes": true,
-        "insufficient": false
-      }
-    },
-    {
-      "ticker": "CDNS",
-      "cfg": {
-        "name": "Stable"
-      },
-      "autoClassified": false,
-      "daily": {
-        "score": 1,
         "maxScore": 6,
         "conditions": [
           {
@@ -5256,12 +4551,218 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "-2.804"
+            "detail": "2.209"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "2,344,030"
+            "detail": "4,556,920"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$325.25"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 325.25,
+          "prevPrice": 319.13,
+          "confirmed": true
+        },
+        "stop": "320.60",
+        "target": "407.30",
+        "rewardMultiplier": 2,
+        "riskPerShare": "28.90",
+        "volumeReliable": true,
+        "details": {
+          "price": 349.5,
+          "vwap": 350.8617611146268,
+          "rsi": "45.3",
+          "macdHist": "2.209",
+          "volume": 3219277,
+          "volSMA": 4556920,
+          "hvn": "291.96",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.0031375070411435455,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.009635645185739308,
+        "outperforming": true,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 461.62,
+        "price": 349.5,
+        "pctFromHigh": -0.24288375720289415,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.07961938347418981,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": true,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "WMT",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 2,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": true,
+            "detail": "Oversold bounce"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "0.056"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "23,565,124"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$119.60 (early)"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "Weak signal. One layer alone is not enough.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 119.6,
+          "prevPrice": 118.28,
+          "confirmed": false
+        },
+        "stop": "118.52",
+        "target": "132.86",
+        "rewardMultiplier": 2,
+        "riskPerShare": "4.78",
+        "volumeReliable": true,
+        "details": {
+          "price": 123.3,
+          "vwap": 123.60832371450542,
+          "rsi": "47.4",
+          "macdHist": "0.056",
+          "volume": 13408015,
+          "volSMA": 23565124,
+          "hvn": "119.74",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 0,
+        "trend": "Bearish",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.03180212014134273,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.019028967914459877,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 135.16,
+        "price": 123.3,
+        "pctFromHigh": -0.08774785439479135,
+        "nearHigh": true,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.15551407624633434,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": true,
+        "above200": true,
+        "stacked": false,
+        "sma200Rising": false,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "BABA",
+      "cfg": {
+        "name": "Speculative"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 1,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": false,
+            "detail": "Weak"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "0.229"
+          },
+          {
+            "name": "Volume > 1×SMA",
+            "on": true,
+            "detail": "8,595,884"
           },
           {
             "name": "Higher Low",
@@ -5271,54 +4772,54 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "12pct"
+            "detail": "0pct"
           }
         ],
         "action": "No setup. Wait for momentum and liquidity to align.",
         "divergence": false,
         "atr": {
-          "percentile": 12,
+          "percentile": 0,
           "compressed": true,
           "expanded": false
         },
         "higherLow": null,
         "stop": null,
         "target": null,
-        "rewardMultiplier": 2,
+        "rewardMultiplier": 2.5,
         "riskPerShare": null,
         "volumeReliable": true,
         "details": {
-          "price": 279.019989,
-          "vwap": 302.0318953949682,
-          "rsi": "38.7",
-          "macdHist": "-2.804",
-          "volume": 1461873,
-          "volSMA": 2344030,
-          "hvn": "328.17",
-          "atrPct": 12
+          "price": 81.56,
+          "vwap": 84.97855479521454,
+          "rsi": "34.4",
+          "macdHist": "0.229",
+          "volume": 9699155,
+          "volSMA": 8595884,
+          "hvn": "108.88",
+          "atrPct": 0
         }
       },
       "weekly": {
-        "score": 0,
-        "trend": "Bearish",
+        "score": 1,
+        "trend": "Bearish, improving",
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.09090323240899145,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.09547404517357189,
+        "tickerReturn": -0.07893845285149627,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.06616530062461341,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 416.69,
-        "price": 279.019989,
-        "pctFromHigh": -0.33038952458662313,
+        "high52w": 181.10001,
+        "price": 81.56,
+        "pctFromHigh": -0.5496411071429538,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.046975475964267405,
+        "return12m1": -0.4071655123465882,
         "positive": false,
         "insufficient": false
       },
@@ -5327,7 +4828,7 @@
         "above150": false,
         "above200": false,
         "stacked": false,
-        "sma200Rising": true,
+        "sma200Rising": false,
         "passes": false,
         "insufficient": false
       }
@@ -5355,12 +4856,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "2.228"
+            "detail": "1.879"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "8,070,733"
+            "detail": "7,641,689"
           },
           {
             "name": "Higher Low",
@@ -5387,12 +4888,12 @@
         "riskPerShare": null,
         "volumeReliable": true,
         "details": {
-          "price": 96.4,
-          "vwap": 97.54598214400988,
-          "rsi": "42.0",
-          "macdHist": "2.228",
-          "volume": 6137199,
-          "volSMA": 8070733,
+          "price": 93.3,
+          "vwap": 96.85560066740123,
+          "rsi": "39.5",
+          "macdHist": "1.879",
+          "volume": 6644201,
+          "volSMA": 7641689,
           "hvn": "164.05",
           "atrPct": 0
         }
@@ -5403,21 +4904,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.072274083341353,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.07684489610593344,
+        "tickerReturn": -0.14864494935669317,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.13587179712981032,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 263.070007,
-        "price": 96.4,
-        "pctFromHigh": -0.6335576179917766,
+        "price": 93.3,
+        "pctFromHigh": -0.6453415535127879,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.5481637588925182,
+        "return12m1": -0.5555032724472773,
         "positive": false,
         "insufficient": false
       },
@@ -5428,6 +4929,105 @@
         "stacked": false,
         "sma200Rising": false,
         "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "MA",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 1,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": true,
+            "detail": "Above"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": false,
+            "detail": "Weak"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "1.446"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "2,796,432"
+          },
+          {
+            "name": "Higher Low",
+            "on": false,
+            "detail": "None"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "14pct"
+          }
+        ],
+        "action": "No setup. Wait for momentum and liquidity to align.",
+        "divergence": false,
+        "atr": {
+          "percentile": 14.000000000000002,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": null,
+        "stop": null,
+        "target": null,
+        "rewardMultiplier": 2,
+        "riskPerShare": null,
+        "volumeReliable": true,
+        "details": {
+          "price": 676.52002,
+          "vwap": 662.9395965744691,
+          "rsi": "58.6",
+          "macdHist": "1.446",
+          "volume": 1963092,
+          "volSMA": 2796432,
+          "hvn": "492.20",
+          "atrPct": 14
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Cautiously bullish",
+        "bullish": true
+      },
+      "relativeStrength": {
+        "tickerReturn": 0.02282973066522731,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.035602882892110166,
+        "outperforming": true,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 686,
+        "price": 676.52002,
+        "pctFromHigh": -0.013819212827988273,
+        "nearHigh": true,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.14858971626268502,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": true,
+        "above150": true,
+        "above200": true,
+        "stacked": true,
+        "sma200Rising": true,
+        "passes": true,
         "insufficient": false
       }
     },
@@ -5454,12 +5054,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "0.262"
+            "detail": "-3.533"
           },
           {
             "name": "Volume > 1.1×SMA",
             "on": false,
-            "detail": "35,257,511"
+            "detail": "33,257,776"
           },
           {
             "name": "Higher Low",
@@ -5469,14 +5069,14 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "26pct"
+            "detail": "24pct"
           }
         ],
         "action": "No setup. Wait for momentum and liquidity to align.",
         "divergence": false,
         "atr": {
-          "percentile": 26,
-          "compressed": false,
+          "percentile": 24,
+          "compressed": true,
           "expanded": false
         },
         "higherLow": {
@@ -5484,20 +5084,20 @@
           "prevPrice": 548.13,
           "confirmed": true
         },
-        "stop": "627.01",
-        "target": "883.03",
+        "stop": "628.00",
+        "target": "838.66",
         "rewardMultiplier": 2,
-        "riskPerShare": "85.34",
+        "riskPerShare": "70.22",
         "volumeReliable": true,
         "details": {
-          "price": 712.34998,
-          "vwap": 753.8910915141672,
-          "rsi": "44.8",
-          "macdHist": "0.262",
-          "volume": 28452799,
-          "volSMA": 35257511,
+          "price": 698.21997,
+          "vwap": 753.9510809823596,
+          "rsi": "43.3",
+          "macdHist": "-3.533",
+          "volume": 25003788,
+          "volSMA": 33257776,
           "hvn": "431.48",
-          "atrPct": 26
+          "atrPct": 24
         }
       },
       "weekly": {
@@ -5506,21 +5106,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": 0.031703443162429554,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.02713263039784912,
-        "outperforming": true,
+        "tickerReturn": -0.045600001487192066,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.03282684926030921,
+        "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 1255,
-        "price": 712.34998,
-        "pctFromHigh": -0.43239045418326694,
+        "price": 698.21997,
+        "pctFromHigh": -0.44364942629482074,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 1.2716738203000872,
+        "return12m1": 1.3455515847402928,
         "positive": true,
         "insufficient": false
       },
@@ -5530,6 +5130,109 @@
         "above200": false,
         "stacked": false,
         "sma200Rising": true,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "NIO",
+      "cfg": {
+        "name": "Speculative"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 1,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": false,
+            "detail": "Weak"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "0.016"
+          },
+          {
+            "name": "Volume > 1×SMA",
+            "on": false,
+            "detail": "42,220,889"
+          },
+          {
+            "name": "Higher Low",
+            "on": true,
+            "detail": "$2.60 (early)"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "44pct"
+          }
+        ],
+        "action": "No setup. Wait for momentum and liquidity to align.",
+        "divergence": false,
+        "atr": {
+          "percentile": 44,
+          "compressed": false,
+          "expanded": false
+        },
+        "higherLow": {
+          "price": 2.6,
+          "prevPrice": 2.49,
+          "confirmed": false
+        },
+        "stop": "2.45",
+        "target": "2.59",
+        "rewardMultiplier": 2.5,
+        "riskPerShare": "0.04",
+        "volumeReliable": true,
+        "details": {
+          "price": 2.49,
+          "vwap": 2.554523115188495,
+          "rsi": "41.9",
+          "macdHist": "0.016",
+          "volume": 41434605,
+          "volSMA": 42220889,
+          "hvn": "4.76",
+          "atrPct": 44
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Bearish, improving",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.07089552238805968,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.05812237016117683,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 7,
+        "price": 2.49,
+        "pctFromHigh": -0.6442857142857142,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.4588014981273408,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
         "passes": false,
         "insufficient": false
       }
@@ -5557,12 +5260,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "-0.259"
+            "detail": "-0.376"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "20,521,515"
+            "detail": "16,979,031"
           },
           {
             "name": "Higher Low",
@@ -5572,13 +5275,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "10pct"
+            "detail": "6pct"
           }
         ],
         "action": "No setup. Wait for momentum and liquidity to align.",
         "divergence": false,
         "atr": {
-          "percentile": 10,
+          "percentile": 6,
           "compressed": true,
           "expanded": false
         },
@@ -5587,20 +5290,20 @@
           "prevPrice": 50.52,
           "confirmed": false
         },
-        "stop": "51.76",
-        "target": "58.45",
+        "stop": "51.84",
+        "target": "57.51",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "1.91",
+        "riskPerShare": "1.62",
         "volumeReliable": true,
         "details": {
-          "price": 53.67,
-          "vwap": 57.053410128051915,
-          "rsi": "45.5",
-          "macdHist": "-0.259",
-          "volume": 12796933,
-          "volSMA": 20521515,
+          "price": 53.46,
+          "vwap": 56.89699441211593,
+          "rsi": "45.1",
+          "macdHist": "-0.376",
+          "volume": 12796478,
+          "volSMA": 16979031,
           "hvn": "68.76",
-          "atrPct": 10
+          "atrPct": 6
         }
       },
       "weekly": {
@@ -5609,21 +5312,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.011055831951354365,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.0156266447159348,
+        "tickerReturn": -0.08128544423440448,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.06851229200752162,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 151,
-        "price": 53.67,
-        "pctFromHigh": -0.6445695364238411,
+        "price": 53.46,
+        "pctFromHigh": -0.6459602649006622,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.2798301486199576,
+        "return12m1": -0.22604107244723332,
         "positive": false,
         "insufficient": false
       },
@@ -5660,12 +5363,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "1.798"
+            "detail": "1.603"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "88,733,408"
+            "detail": "84,625,329"
           },
           {
             "name": "Higher Low",
@@ -5690,19 +5393,19 @@
           "prevPrice": 67.019997,
           "confirmed": true
         },
-        "stop": "73.86",
-        "target": "118.17",
+        "stop": "74.13",
+        "target": "114.10",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "12.66",
+        "riskPerShare": "11.42",
         "volumeReliable": true,
         "details": {
-          "price": 86.52,
-          "vwap": 90.99163292542711,
-          "rsi": "41.1",
-          "macdHist": "1.798",
-          "volume": 69382669,
-          "volSMA": 88733408,
-          "hvn": "79.42",
+          "price": 85.55,
+          "vwap": 90.83628309248179,
+          "rsi": "40.4",
+          "macdHist": "1.603",
+          "volume": 69100362,
+          "volSMA": 84625329,
+          "hvn": "80.05",
           "atrPct": 0
         }
       },
@@ -5712,21 +5415,21 @@
         "bullish": false
       },
       "relativeStrength": {
-        "tickerReturn": -0.03684737838138709,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.04141819114596752,
+        "tickerReturn": -0.08863321614999475,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.0758600639231119,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
         "high52w": 294.29874,
-        "price": 86.52,
-        "pctFromHigh": -0.7060130124920005,
+        "price": 85.55,
+        "pctFromHigh": -0.7093089831101553,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": 1.7306461932181698,
+        "return12m1": 1.873985202959408,
         "positive": true,
         "insufficient": false
       },
@@ -5763,12 +5466,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "1.658"
+            "detail": "1.463"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "25,452,204"
+            "detail": "24,597,220"
           },
           {
             "name": "Higher Low",
@@ -5778,13 +5481,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "26pct"
+            "detail": "24pct"
           }
         ],
         "action": "No setup. Wait for momentum and liquidity to align.",
         "divergence": false,
         "atr": {
-          "percentile": 26,
+          "percentile": 24,
           "compressed": true,
           "expanded": false
         },
@@ -5795,14 +5498,14 @@
         "riskPerShare": null,
         "volumeReliable": true,
         "details": {
-          "price": 384.23999,
-          "vwap": 379.9701956240777,
-          "rsi": "50.8",
-          "macdHist": "1.658",
-          "volume": 15555832,
-          "volSMA": 25452204,
+          "price": 387.54001,
+          "vwap": 377.87661900990236,
+          "rsi": "52.4",
+          "macdHist": "1.463",
+          "volume": 19469277,
+          "volSMA": 24597220,
           "hvn": "403.14",
-          "atrPct": 26
+          "atrPct": 24
         }
       },
       "weekly": {
@@ -5811,21 +5514,21 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": -0.07127841656929845,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": -0.07584922933387889,
+        "tickerReturn": -0.0869810603350389,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.07420790810815604,
         "outperforming": false,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 469.39999,
-        "price": 384.23999,
-        "pctFromHigh": -0.18142309717560928,
+        "high52w": 463.12,
+        "price": 387.54001,
+        "pctFromHigh": -0.16319742183451375,
         "nearHigh": false,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.1582314442643995,
+        "return12m1": -0.09988251457918126,
         "positive": false,
         "insufficient": false
       },
@@ -5862,12 +5565,12 @@
           {
             "name": "MACD Momentum",
             "on": false,
-            "detail": "-0.020"
+            "detail": "-0.077"
           },
           {
             "name": "Volume > 1×SMA",
             "on": false,
-            "detail": "12,651,104"
+            "detail": "11,831,883"
           },
           {
             "name": "Higher Low",
@@ -5877,13 +5580,13 @@
           {
             "name": "ATR Expanded",
             "on": false,
-            "detail": "32pct"
+            "detail": "30pct"
           }
         ],
         "action": "No setup. Wait for momentum and liquidity to align.",
         "divergence": false,
         "atr": {
-          "percentile": 32,
+          "percentile": 30,
           "compressed": true,
           "expanded": false
         },
@@ -5892,20 +5595,119 @@
           "prevPrice": 13.559,
           "confirmed": false
         },
-        "stop": "13.97",
-        "target": "16.84",
+        "stop": "13.98",
+        "target": "14.94",
         "rewardMultiplier": 2.5,
-        "riskPerShare": "0.82",
+        "riskPerShare": "0.28",
         "volumeReliable": true,
         "details": {
-          "price": 14.79,
-          "vwap": 14.964599543942555,
-          "rsi": "50.4",
-          "macdHist": "-0.020",
-          "volume": 9305634,
-          "volSMA": 12651104,
+          "price": 14.255,
+          "vwap": 14.962885216071351,
+          "rsi": "45.6",
+          "macdHist": "-0.077",
+          "volume": 6843146,
+          "volSMA": 11831883,
           "hvn": "14.88",
-          "atrPct": 32
+          "atrPct": 30
+        }
+      },
+      "weekly": {
+        "score": 0,
+        "trend": "Bearish",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.03617308992562531,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.023399937698742455,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 40.9,
+        "price": 14.255,
+        "pctFromHigh": -0.6514669926650366,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.6196926282886168,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
+        "above150": false,
+        "above200": false,
+        "stacked": false,
+        "sma200Rising": false,
+        "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "V",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 1,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": true,
+            "detail": "Above"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": false,
+            "detail": "Weak"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "1.147"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "5,046,303"
+          },
+          {
+            "name": "Higher Low",
+            "on": false,
+            "detail": "None"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "12pct"
+          }
+        ],
+        "action": "No setup. Wait for momentum and liquidity to align.",
+        "divergence": false,
+        "atr": {
+          "percentile": 12,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": null,
+        "stop": null,
+        "target": null,
+        "rewardMultiplier": 2,
+        "riskPerShare": null,
+        "volumeReliable": true,
+        "details": {
+          "price": 443.10999,
+          "vwap": 431.2416436906198,
+          "rsi": "61.5",
+          "macdHist": "1.147",
+          "volume": 3433930,
+          "volSMA": 5046303,
+          "hvn": "328.71",
+          "atrPct": 12
         }
       },
       "weekly": {
@@ -5914,31 +5716,229 @@
         "bullish": true
       },
       "relativeStrength": {
-        "tickerReturn": 0.013013698630136952,
-        "spyReturn": 0.0045708127645804324,
-        "excessReturn": 0.00844288586555652,
+        "tickerReturn": 0.042685342494764224,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.05545849472164708,
         "outperforming": true,
         "insufficient": false
       },
       "high52w": {
-        "high52w": 40.9,
-        "price": 14.79,
-        "pctFromHigh": -0.6383863080684596,
-        "nearHigh": false,
+        "high52w": 448.63,
+        "price": 443.10999,
+        "pctFromHigh": -0.012304148184472757,
+        "nearHigh": true,
         "insufficient": false
       },
       "momentum": {
-        "return12m1": -0.6230749151657532,
-        "positive": false,
+        "return12m1": 0.20907479228095074,
+        "positive": true,
         "insufficient": false
       },
       "trend": {
         "above50": true,
+        "above150": true,
+        "above200": true,
+        "stacked": true,
+        "sma200Rising": true,
+        "passes": true,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "CDNS",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 0,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": false,
+            "detail": "Weak"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "-3.122"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "2,288,301"
+          },
+          {
+            "name": "Higher Low",
+            "on": false,
+            "detail": "None"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "10pct"
+          }
+        ],
+        "action": "No setup. Wait for momentum and liquidity to align.",
+        "divergence": false,
+        "atr": {
+          "percentile": 10,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": null,
+        "stop": null,
+        "target": null,
+        "rewardMultiplier": 2,
+        "riskPerShare": null,
+        "volumeReliable": true,
+        "details": {
+          "price": 272.14999,
+          "vwap": 300.4016204557543,
+          "rsi": "36.1",
+          "macdHist": "-3.122",
+          "volume": 2086511,
+          "volSMA": 2288301,
+          "hvn": "328.17",
+          "atrPct": 10
+        }
+      },
+      "weekly": {
+        "score": 0,
+        "trend": "Bearish",
+        "bullish": false
+      },
+      "relativeStrength": {
+        "tickerReturn": -0.12808768782238167,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": -0.11531453559549881,
+        "outperforming": false,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 416.69,
+        "price": 272.14999,
+        "pctFromHigh": -0.346876598910461,
+        "nearHigh": false,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": -0.03396172717137416,
+        "positive": false,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": false,
         "above150": false,
         "above200": false,
         "stacked": false,
-        "sma200Rising": false,
+        "sma200Rising": true,
         "passes": false,
+        "insufficient": false
+      }
+    },
+    {
+      "ticker": "PG",
+      "cfg": {
+        "name": "Stable"
+      },
+      "autoClassified": false,
+      "daily": {
+        "score": 0,
+        "maxScore": 6,
+        "conditions": [
+          {
+            "name": "VWAP Bias",
+            "on": false,
+            "detail": "Below"
+          },
+          {
+            "name": "RSI Momentum",
+            "on": false,
+            "detail": "Weak"
+          },
+          {
+            "name": "MACD Momentum",
+            "on": false,
+            "detail": "-0.327"
+          },
+          {
+            "name": "Volume > 1.1×SMA",
+            "on": false,
+            "detail": "8,115,215"
+          },
+          {
+            "name": "Higher Low",
+            "on": false,
+            "detail": "None"
+          },
+          {
+            "name": "ATR Expanded",
+            "on": false,
+            "detail": "0pct"
+          }
+        ],
+        "action": "No setup. Wait for momentum and liquidity to align.",
+        "divergence": false,
+        "atr": {
+          "percentile": 0,
+          "compressed": true,
+          "expanded": false
+        },
+        "higherLow": null,
+        "stop": null,
+        "target": null,
+        "rewardMultiplier": 2,
+        "riskPerShare": null,
+        "volumeReliable": true,
+        "details": {
+          "price": 173.85001,
+          "vwap": 174.2265726370706,
+          "rsi": "53.6",
+          "macdHist": "-0.327",
+          "volume": 5068538,
+          "volSMA": 8115215,
+          "hvn": "144.73",
+          "atrPct": 0
+        }
+      },
+      "weekly": {
+        "score": 1,
+        "trend": "Cautiously bullish",
+        "bullish": true
+      },
+      "relativeStrength": {
+        "tickerReturn": 0.010638332504631249,
+        "spyReturn": -0.012773152226882854,
+        "excessReturn": 0.023411484731514103,
+        "outperforming": true,
+        "insufficient": false
+      },
+      "high52w": {
+        "high52w": 178.24001,
+        "price": 173.85001,
+        "pctFromHigh": -0.02462971136502974,
+        "nearHigh": true,
+        "insufficient": false
+      },
+      "momentum": {
+        "return12m1": 0.1963754446721005,
+        "positive": true,
+        "insufficient": false
+      },
+      "trend": {
+        "above50": true,
+        "above150": true,
+        "above200": true,
+        "stacked": true,
+        "sma200Rising": true,
+        "passes": true,
         "insufficient": false
       }
     }
